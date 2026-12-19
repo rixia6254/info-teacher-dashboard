@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:06:06.685045+00:00",
+  "generated_at": "2026-12-19T00:57:58.395771+00:00",
   "items": [
     {
       "id": "01d3551fbdf4",
@@ -26,71 +26,11 @@
       ]
     },
     {
-      "id": "d5094d5831a4",
-      "title": "Introducing the Hugging Face LLM Inference Container for Amazon SageMaker",
-      "url": "https://huggingface.co/blog/sagemaker-huggingface-llm",
-      "date": "Wed, 31 May 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "47a8c1657c8e",
-      "title": "Introducing BERTopic Integration with the Hugging Face Hub",
-      "url": "https://huggingface.co/blog/bertopic",
-      "date": "Wed, 31 May 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "134268def39c",
-      "title": "Understanding BigBird's Block Sparse Attention",
-      "url": "https://huggingface.co/blog/big-bird",
-      "date": "Wed, 31 Mar 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ffd9e2a33071",
-      "title": "Google releases Gemma 2 2B, ShieldGemma and Gemma Scope",
-      "url": "https://huggingface.co/blog/gemma-july-update",
-      "date": "Wed, 31 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b14ffcddc373",
       "title": "Building an early warning system for LLM-aided biological threat creation",
       "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
       "date": "Wed, 31 Jan 2024 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ebab6bf73cfa",
-      "title": "Introducing the Enterprise Scenarios Leaderboard: a Leaderboard for Real World Use Cases",
-      "url": "https://huggingface.co/blog/leaderboard-patronus",
-      "date": "Wed, 31 Jan 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -115,18 +55,6 @@
       "url": "https://openai.com/index/dall-e-introducing-outpainting",
       "date": "Wed, 31 Aug 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d4f7ae57b13b",
-      "title": "OpenRAIL: Towards open and responsible AI licensing frameworks",
-      "url": "https://huggingface.co/blog/open_rail",
-      "date": "Wed, 31 Aug 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -194,18 +122,6 @@
       ]
     },
     {
-      "id": "9e3e2a247fdf",
-      "title": "VQ-Diffusion",
-      "url": "https://huggingface.co/blog/vq-diffusion",
-      "date": "Wed, 30 Nov 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "5d8606e2ce55",
       "title": "OpenAI Fellows Fall 2018",
       "url": "https://openai.com/index/openai-fellows",
@@ -230,54 +146,6 @@
       ]
     },
     {
-      "id": "c8a9d5b9f764",
-      "title": "AudioLDM 2, but faster ⚡️",
-      "url": "https://huggingface.co/blog/audioldm2",
-      "date": "Wed, 30 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5857d0f63634",
-      "title": "How to Build an MCP Server with Gradio",
-      "url": "https://huggingface.co/blog/gradio-mcp",
-      "date": "Wed, 30 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8c36b3928d86",
-      "title": "The 4 Things Qwen-3’s Chat Template Teaches Us",
-      "url": "https://huggingface.co/blog/qwen-3-chat-template-deep-dive",
-      "date": "Wed, 30 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "f768b875b2c3",
-      "title": "On the Shifting Global Compute Landscape",
-      "url": "https://huggingface.co/blog/huggingface/shifting-compute-landscape",
-      "date": "Wed, 29 Oct 2025 13:56:45 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "990af187793c",
       "title": "gpt-oss-safeguard technical report",
       "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
@@ -295,18 +163,6 @@
       "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
       "date": "Wed, 29 Oct 2025 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "1ae78998aeec",
-      "title": "Building a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac",
-      "url": "https://huggingface.co/blog/lerobotxnvidia-healthcare",
-      "date": "Wed, 29 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -374,30 +230,6 @@
       ]
     },
     {
-      "id": "d1df20c20978",
-      "title": "Benchmarking Text Generation Inference",
-      "url": "https://huggingface.co/blog/tgi-benchmarking",
-      "date": "Wed, 29 May 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3d0090cb92f3",
-      "title": "Liftoff! How to get started with your first ML project 🚀",
-      "url": "https://huggingface.co/blog/your-first-ml-project",
-      "date": "Wed, 29 Jun 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "cc8e132c6199",
       "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
       "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
@@ -446,18 +278,6 @@
       ]
     },
     {
-      "id": "6af9b6a70003",
-      "title": "Granite 4.1 LLMs: How They’re Built",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-4-1",
-      "date": "Wed, 29 Apr 2026 15:01:48 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "0889e6f0be8e",
       "title": "Building the compute infrastructure for the Intelligence Age",
       "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
@@ -482,35 +302,11 @@
       ]
     },
     {
-      "id": "a89e6f10b7ac",
-      "title": "DeepInfra on Hugging Face Inference Providers 🔥",
-      "url": "https://huggingface.co/blog/inference-providers-deepinfra",
-      "date": "Wed, 29 Apr 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "341a35838ae8",
       "title": "DALL·E now available without waitlist",
       "url": "https://openai.com/index/dall-e-now-available-without-waitlist",
       "date": "Wed, 28 Sep 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "a940258e362e",
-      "title": "Image Classification with AutoTrain",
-      "url": "https://huggingface.co/blog/autotrain-image-classification",
-      "date": "Wed, 28 Sep 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -566,18 +362,6 @@
       ]
     },
     {
-      "id": "99b35aab4472",
-      "title": "CodeAgents + Structure: A Better Way to Execute Actions",
-      "url": "https://huggingface.co/blog/structured-codeagent",
-      "date": "Wed, 28 May 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "58e2dc57bfb7",
       "title": "Introducing OpenAI London",
       "url": "https://openai.com/index/introducing-openai-london",
@@ -614,9 +398,9 @@
       ]
     },
     {
-      "id": "075fc545e694",
-      "title": "The next chapter for AI in the EU",
-      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+      "id": "cf58b7400fc9",
+      "title": "EMEA Youth & Wellbeing Grant",
+      "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
       "date": "Wed, 28 Jan 2026 01:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -626,9 +410,9 @@
       ]
     },
     {
-      "id": "cf58b7400fc9",
-      "title": "EMEA Youth & Wellbeing Grant",
-      "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+      "id": "075fc545e694",
+      "title": "The next chapter for AI in the EU",
+      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
       "date": "Wed, 28 Jan 2026 01:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -643,30 +427,6 @@
       "url": "https://openai.com/index/ai-agent-link-safety",
       "date": "Wed, 28 Jan 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "47a8fa05d40e",
-      "title": "We Got Claude to Build CUDA Kernels and teach open models!",
-      "url": "https://huggingface.co/blog/upskill",
-      "date": "Wed, 28 Jan 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "28b58504ebbb",
-      "title": "StarCoder2 and The Stack v2",
-      "url": "https://huggingface.co/blog/starcoder2",
-      "date": "Wed, 28 Feb 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -722,42 +482,6 @@
       ]
     },
     {
-      "id": "5b218fefef6f",
-      "title": "Reachy Mini goes fully local",
-      "url": "https://huggingface.co/blog/local-reachy-mini-conversation",
-      "date": "Wed, 27 May 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e2e168c60835",
-      "title": "Shipping a Trillion Parameters With a Hub Bucket: Delta Weight Sync in TRL",
-      "url": "https://huggingface.co/blog/delta-weight-sync",
-      "date": "Wed, 27 May 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ec987fcb9f5c",
-      "title": "Faster Text Generation with TensorFlow and XLA",
-      "url": "https://huggingface.co/blog/tf-xla-generate",
-      "date": "Wed, 27 Jul 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b62df9776d1d",
       "title": "Collective alignment: public input on our Model Spec",
       "url": "https://openai.com/index/collective-alignment-aug-2025-updates",
@@ -775,18 +499,6 @@
       "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
       "date": "Wed, 27 Aug 2025 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "7e481c3e93ab",
-      "title": "Director of Machine Learning Insights",
-      "url": "https://huggingface.co/blog/ml-director-insights",
-      "date": "Wed, 27 Apr 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -818,35 +530,11 @@
       ]
     },
     {
-      "id": "82eb70a6aa13",
-      "title": "Open R1: Update #4",
-      "url": "https://huggingface.co/blog/open-r1/update-4",
-      "date": "Wed, 26 Mar 2025 18:47:29 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "93ab52ac25cc",
       "title": "Security on the path to AGI",
       "url": "https://openai.com/index/security-on-the-path-to-agi",
       "date": "Wed, 26 Mar 2025 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "804cf0859bec",
-      "title": "Training and Finetuning Reranker Models with Sentence Transformers",
-      "url": "https://huggingface.co/blog/train-reranker",
-      "date": "Wed, 26 Mar 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -866,9 +554,9 @@
       ]
     },
     {
-      "id": "d6bb1031e66b",
-      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
-      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+      "id": "cdfc10030b4b",
+      "title": "Learning never stops: How AI makes learning continuous",
+      "url": "https://openai.com/index/learning-never-stops",
       "date": "Wed, 26 Aug 2026 10:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -878,9 +566,9 @@
       ]
     },
     {
-      "id": "cdfc10030b4b",
-      "title": "Learning never stops: How AI makes learning continuous",
-      "url": "https://openai.com/index/learning-never-stops",
+      "id": "d6bb1031e66b",
+      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
       "date": "Wed, 26 Aug 2026 10:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -926,59 +614,11 @@
       ]
     },
     {
-      "id": "573df40be2aa",
-      "title": "Running IF with 🧨 diffusers on a Free Tier Google Colab",
-      "url": "https://huggingface.co/blog/if",
-      "date": "Wed, 26 Apr 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "bc3c5929ee49",
-      "title": "Databricks ❤️ Hugging Face: up to 40% faster training and tuning of Large Language Models",
-      "url": "https://huggingface.co/blog/databricks-case-study",
-      "date": "Wed, 26 Apr 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "171db9cdbe71",
-      "title": "Llama can now see and run on your device - welcome Llama 3.2",
-      "url": "https://huggingface.co/blog/llama32",
-      "date": "Wed, 25 Sep 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "819521d77d44",
       "title": "Frontier Model Forum updates",
       "url": "https://openai.com/index/frontier-model-forum-updates",
       "date": "Wed, 25 Oct 2023 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2778360f98e0",
-      "title": "Interactively explore your Huggingface dataset with one line of code",
-      "url": "https://huggingface.co/blog/scalable-data-inspection",
-      "date": "Wed, 25 Oct 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -998,11 +638,11 @@
       ]
     },
     {
-      "id": "c15e7ea5b097",
-      "title": "Introducing Pull Requests and Discussions 🥳",
-      "url": "https://huggingface.co/blog/community-update",
-      "date": "Wed, 25 May 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "e70080198a7c",
+      "title": "Team update",
+      "url": "https://openai.com/index/team-update",
+      "date": "Wed, 25 May 2016 07:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1013,18 +653,6 @@
       "id": "c57e5be7c3ab",
       "title": "Adversarial training methods for semi-supervised text classification",
       "url": "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification",
-      "date": "Wed, 25 May 2016 07:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e70080198a7c",
-      "title": "Team update",
-      "url": "https://openai.com/index/team-update",
       "date": "Wed, 25 May 2016 07:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -1106,47 +734,11 @@
       ]
     },
     {
-      "id": "ceaaacdb3460",
-      "title": "Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA",
-      "url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes",
-      "date": "Wed, 24 May 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e55b651d5ece",
-      "title": "Hugging Face Collaborates with Microsoft to launch Hugging Face Model Catalog on Azure",
-      "url": "https://huggingface.co/blog/hugging-face-endpoints-on-azure",
-      "date": "Wed, 24 May 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "6652b2250462",
       "title": "OpenAI Baselines: DQN",
       "url": "https://openai.com/index/openai-baselines-dqn",
       "date": "Wed, 24 May 2017 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9662972e681e",
-      "title": "Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel",
-      "url": "https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel",
-      "date": "Wed, 24 Jun 2026 16:00:13 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1166,18 +758,6 @@
       ]
     },
     {
-      "id": "c8f3104266f9",
-      "title": "Introducing the FFASR Leaderboard: Benchmarking ASR in the Real World",
-      "url": "https://huggingface.co/blog/ffasr-leaderboard",
-      "date": "Wed, 24 Jun 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "33dcf0f1015c",
       "title": "Improving Model Safety Behavior with Rule-Based Rewards",
       "url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
@@ -1190,35 +770,11 @@
       ]
     },
     {
-      "id": "d650e35859d0",
-      "title": "Open-source LLMs as LangChain Agents",
-      "url": "https://huggingface.co/blog/open-source-llms-as-agents",
-      "date": "Wed, 24 Jan 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b20a26c1cd62",
       "title": "Our approach to alignment research",
       "url": "https://openai.com/index/our-approach-to-alignment-research",
       "date": "Wed, 24 Aug 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "21ed3b34ce4f",
-      "title": "Visualize proteins on Hugging Face Spaces",
-      "url": "https://huggingface.co/blog/spaces_3dmoljs",
-      "date": "Wed, 24 Aug 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1286,18 +842,6 @@
       ]
     },
     {
-      "id": "7cff1964bf19",
-      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
-      "url": "https://openai.com/index/ringg",
-      "date": "Wed, 23 Sep 2026 12:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "7357353a1f1d",
       "title": "How invideo improves color grading 3x with GPT‑6 Astra",
       "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
@@ -1313,6 +857,18 @@
       "id": "01d4e543c941",
       "title": "Sam Altman’s remarks at the United Nations Security Council",
       "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "date": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7cff1964bf19",
+      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "url": "https://openai.com/index/ringg",
       "date": "Wed, 23 Sep 2026 12:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -1394,78 +950,6 @@
       ]
     },
     {
-      "id": "b021a843bf65",
-      "title": "Introducing SynthID Text",
-      "url": "https://huggingface.co/blog/synthid-text",
-      "date": "Wed, 23 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9ae09fb6d6ab",
-      "title": "Introducing HUGS - Scale your AI with Open Models",
-      "url": "https://huggingface.co/blog/hugs",
-      "date": "Wed, 23 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2f8ab2e81837",
-      "title": "CinePile 2.0 - making stronger datasets with adversarial refinement",
-      "url": "https://huggingface.co/blog/cinepile2",
-      "date": "Wed, 23 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4d4046d553c8",
-      "title": "Director of Machine Learning Insights [Part 4]",
-      "url": "https://huggingface.co/blog/ml-director-insights-4",
-      "date": "Wed, 23 Nov 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "a8ebeb357ff5",
-      "title": "Machine Learning Experts - Margaret Mitchell",
-      "url": "https://huggingface.co/blog/meg-mitchell-interview",
-      "date": "Wed, 23 Mar 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c3b523229c46",
-      "title": "Model ML is helping financial firms rebuild with AI from the ground up",
-      "url": "https://openai.com/index/model-ml-chaz-englander",
-      "date": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "420cfdad49cb",
       "title": "Announcing OpenAI DevDay 2025",
       "url": "https://openai.com/index/announcing-devday-2025",
@@ -1478,35 +962,11 @@
       ]
     },
     {
-      "id": "469948b29fb5",
-      "title": "TimeScope: How Long Can Your Video Large Multimodal Model Go?",
-      "url": "https://huggingface.co/blog/timescope-video-lmm-benchmark",
+      "id": "c3b523229c46",
+      "title": "Model ML is helping financial firms rebuild with AI from the ground up",
+      "url": "https://openai.com/index/model-ml-chaz-englander",
       "date": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "cde2fe77d1be",
-      "title": "Fast LoRA inference for Flux with Diffusers and PEFT",
-      "url": "https://huggingface.co/blog/lora-fast",
-      "date": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "25049a990b64",
-      "title": "Making LLMs lighter with AutoGPTQ and transformers",
-      "url": "https://huggingface.co/blog/gptq-integration",
-      "date": "Wed, 23 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1550,59 +1010,11 @@
       ]
     },
     {
-      "id": "3dd386c53e79",
-      "title": "Hugging Face and VirusTotal collaborate to strengthen AI security",
-      "url": "https://huggingface.co/blog/virustotal",
-      "date": "Wed, 22 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3a1112afb520",
-      "title": "Sentence Transformers is joining Hugging Face!",
-      "url": "https://huggingface.co/blog/sentence-transformers-joins-hf",
-      "date": "Wed, 22 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "1def834b2307",
       "title": "A landmark multi-year global partnership with News Corp",
       "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
       "date": "Wed, 22 May 2024 13:15:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "544ac102e3e4",
-      "title": "Deploy models on AWS Inferentia2 from Hugging Face",
-      "url": "https://huggingface.co/blog/inferentia-inference-endpoints",
-      "date": "Wed, 22 May 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4e4deaeb9940",
-      "title": "Convert Transformers to ONNX with Hugging Face Optimum",
-      "url": "https://huggingface.co/blog/convert-transformers-to-onnx",
-      "date": "Wed, 22 Jun 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1694,11 +1106,11 @@
       ]
     },
     {
-      "id": "a99b99d06d65",
-      "title": "Hugging Face and FriendliAI partner to supercharge model deployment on the Hub",
-      "url": "https://huggingface.co/blog/friendliai-partnership",
-      "date": "Wed, 22 Jan 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "b9cfd90c4451",
+      "title": "Making ChatGPT better for clinicians",
+      "url": "https://openai.com/index/making-chatgpt-better-for-clinicians",
+      "date": "Wed, 22 Apr 2026 15:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -1706,10 +1118,10 @@
       ]
     },
     {
-      "id": "b9cfd90c4451",
-      "title": "Making ChatGPT better for clinicians",
-      "url": "https://openai.com/index/making-chatgpt-better-for-clinicians",
-      "date": "Wed, 22 Apr 2026 15:00:00 GMT",
+      "id": "5278705df0e5",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "date": "Wed, 22 Apr 2026 10:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -1733,18 +1145,6 @@
       "id": "c30ec7b01482",
       "title": "Introducing workspace agents in ChatGPT",
       "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
-      "date": "Wed, 22 Apr 2026 10:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5278705df0e5",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
       "date": "Wed, 22 Apr 2026 10:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -1922,82 +1322,10 @@
       ]
     },
     {
-      "id": "4126b60f4066",
-      "title": "Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance",
-      "url": "https://huggingface.co/blog/tiiuae/falcon-h1",
-      "date": "Wed, 21 May 2025 06:52:13 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e45b507cf600",
-      "title": "Falcon-Arabic: A Breakthrough in Arabic Language Models",
-      "url": "https://huggingface.co/blog/tiiuae/falcon-arabic",
-      "date": "Wed, 21 May 2025 06:35:36 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "fc2f56f426ee",
-      "title": "Exploring Quantization Backends in Diffusers",
-      "url": "https://huggingface.co/blog/diffusers-quantization",
-      "date": "Wed, 21 May 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "55e3c4e66c93",
-      "title": "nanoVLM: The simplest repository to train your VLM in pure PyTorch",
-      "url": "https://huggingface.co/blog/nanovlm",
-      "date": "Wed, 21 May 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "71c27c70d137",
       "title": "How Higgsfield turns simple ideas into cinematic social videos",
       "url": "https://openai.com/index/higgsfield",
       "date": "Wed, 21 Jan 2026 10:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b3e55251abd8",
-      "title": "AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality",
-      "url": "https://huggingface.co/blog/ibm-research/assetopsbench-playground-on-hugging-face",
-      "date": "Wed, 21 Jan 2026 06:25:31 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "03d0ef228762",
-      "title": "Introducing Edu for Countries",
-      "url": "https://openai.com/index/edu-for-countries",
-      "date": "Wed, 21 Jan 2026 01:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -2018,23 +1346,11 @@
       ]
     },
     {
-      "id": "bf5f4f217684",
-      "title": "Welcome Gemma - Google’s new open LLM",
-      "url": "https://huggingface.co/blog/gemma",
-      "date": "Wed, 21 Feb 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "176a37b3be16",
-      "title": "Zero-shot image segmentation with CLIPSeg",
-      "url": "https://huggingface.co/blog/clipseg-zero-shot",
-      "date": "Wed, 21 Dec 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "03d0ef228762",
+      "title": "Introducing Edu for Countries",
+      "url": "https://openai.com/index/edu-for-countries",
+      "date": "Wed, 21 Jan 2026 01:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2054,30 +1370,6 @@
       ]
     },
     {
-      "id": "c51b664b4564",
-      "title": "Improving Hugging Face Training Efficiency Through Packing with Flash Attention 2",
-      "url": "https://huggingface.co/blog/packing-with-FA2",
-      "date": "Wed, 21 Aug 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "adc0eec8518d",
-      "title": "The Age of Machine Learning As Code Has Arrived",
-      "url": "https://huggingface.co/blog/the-age-of-ml-as-code",
-      "date": "Wed, 20 Oct 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "17312c41fe4b",
       "title": "Building smarter maps with GPT-4o vision fine-tuning",
       "url": "https://openai.com/index/grab",
@@ -2090,57 +1382,9 @@
       ]
     },
     {
-      "id": "1d85b256a9a2",
-      "title": "Letting Large Models Debate: The First Multilingual LLM Debate Competition",
-      "url": "https://huggingface.co/blog/debate",
-      "date": "Wed, 20 Nov 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c9e45fed196e",
-      "title": "From Files to Chunks: Improving HF Storage Efficiency",
-      "url": "https://huggingface.co/blog/from-files-to-chunks",
-      "date": "Wed, 20 Nov 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "0ff0fa054a07",
-      "title": "Faster Text Generation with Self-Speculative Decoding",
-      "url": "https://huggingface.co/blog/layerskip",
-      "date": "Wed, 20 Nov 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "772c38b7a618",
-      "title": "Introducing the Open Leaderboard for Japanese LLMs!",
-      "url": "https://huggingface.co/blog/leaderboard-japanese",
-      "date": "Wed, 20 Nov 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "7f625f666338",
-      "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
-      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+      "id": "cb920945cfca",
+      "title": "How Ramp engineers accelerate code review with Codex",
+      "url": "https://openai.com/index/ramp",
       "date": "Wed, 20 May 2026 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -2162,47 +1406,11 @@
       ]
     },
     {
-      "id": "cb920945cfca",
-      "title": "How Ramp engineers accelerate code review with Codex",
-      "url": "https://openai.com/index/ramp",
+      "id": "7f625f666338",
+      "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
       "date": "Wed, 20 May 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e4400fb4df78",
-      "title": "A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake",
-      "url": "https://huggingface.co/blog/phi2-intel-meteor-lake",
-      "date": "Wed, 20 Mar 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ee03035f24cb",
-      "title": "Cosmopedia: how to create large-scale synthetic data for pre-training Large Language Models",
-      "url": "https://huggingface.co/blog/cosmopedia",
-      "date": "Wed, 20 Mar 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5e1c7567b105",
-      "title": "GaLore: Advancing Large Model Training on Consumer-grade Hardware",
-      "url": "https://huggingface.co/blog/galore",
-      "date": "Wed, 20 Mar 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2215,30 +1423,6 @@
       "url": "https://openai.com/index/dall-e-now-available-in-beta",
       "date": "Wed, 20 Jul 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "09e01470b030",
-      "title": "Speculative Decoding for 2x Faster Whisper Inference",
-      "url": "https://huggingface.co/blog/whisper-speculative-decoding",
-      "date": "Wed, 20 Dec 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2d0a64ac846f",
-      "title": "NVIDIA Releases 6 Million Multi-Lingual Reasoning Dataset",
-      "url": "https://huggingface.co/blog/nvidia/multilingual-reasoning-v1",
-      "date": "Wed, 20 Aug 2025 22:13:18 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2263,18 +1447,6 @@
       "url": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
       "date": "Wed, 19 Oct 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d3a884df2a4f",
-      "title": "MTEB: Massive Text Embedding Benchmark",
-      "url": "https://huggingface.co/blog/mteb",
-      "date": "Wed, 19 Oct 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2310,30 +1482,6 @@
       "title": "OpenAI and Target team up on new AI-powered experiences",
       "url": "https://openai.com/index/target-partnership",
       "date": "Wed, 19 Nov 2025 06:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b57f8af84396",
-      "title": "Apriel-H1: The Surprising Key to Distilling Efficient Reasoning Models",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/apriel-h1",
-      "date": "Wed, 19 Nov 2025 05:19:07 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "778f8db71ab2",
-      "title": "GPT-5.1-Codex-Max System Card",
-      "url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
-      "date": "Wed, 19 Nov 2025 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -2378,35 +1526,11 @@
       ]
     },
     {
-      "id": "bc428b1feab2",
-      "title": "AI Policy @🤗: Response to the White House AI Action Plan RFI",
-      "url": "https://huggingface.co/blog/ai-action-wh-2025",
-      "date": "Wed, 19 Mar 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2d0943944972",
-      "title": "Going multimodal: How Prezi is leveraging the Hub and the Expert Support Program to accelerate their ML roadmap",
-      "url": "https://huggingface.co/blog/prezi-case-study",
-      "date": "Wed, 19 Jun 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c0882d8461a5",
-      "title": "PaliGemma 2 Mix - New Instruction Vision Language Models by Google",
-      "url": "https://huggingface.co/blog/paligemma2mix",
-      "date": "Wed, 19 Feb 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "778f8db71ab2",
+      "title": "GPT-5.1-Codex-Max System Card",
+      "url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+      "date": "Wed, 19 Nov 2025 00:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2443,18 +1567,6 @@
       "url": "https://openai.com/index/replit",
       "date": "Wed, 19 Aug 2026 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b08a603774ef",
-      "title": "Fine-tuning LLMs to 1.58bit: extreme quantization made easy",
-      "url": "https://huggingface.co/blog/1_58_llm_extreme_quantization",
-      "date": "Wed, 18 Sep 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2630,18 +1742,6 @@
       ]
     },
     {
-      "id": "07c7935bcb69",
-      "title": "An Introduction to Q-Learning Part 1",
-      "url": "https://huggingface.co/blog/deep-rl-q-part1",
-      "date": "Wed, 18 May 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "0962d4aa67a9",
       "title": "Preparing for future AI risks in biology",
       "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
@@ -2690,47 +1790,11 @@
       ]
     },
     {
-      "id": "a48598059a69",
-      "title": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
-      "url": "https://huggingface.co/blog/ibm-research/itbenchandmast",
-      "date": "Wed, 18 Feb 2026 16:15:45 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "71e1d3f50bfa",
       "title": "Introducing EVMbench",
       "url": "https://openai.com/index/introducing-evmbench",
       "date": "Wed, 18 Feb 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "a10c31319962",
-      "title": "One-Shot Any Web App with Gradio's gr.HTML",
-      "url": "https://huggingface.co/blog/gradio-html-one-shot-apps",
-      "date": "Wed, 18 Feb 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4df75699bcf2",
-      "title": "Bamba: Inference-Efficient Hybrid Mamba2 Model",
-      "url": "https://huggingface.co/blog/bamba",
-      "date": "Wed, 18 Dec 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2762,30 +1826,6 @@
       ]
     },
     {
-      "id": "cee590182191",
-      "title": "Public AI on Hugging Face Inference Providers 🔥",
-      "url": "https://huggingface.co/blog/inference-providers-publicai",
-      "date": "Wed, 17 Sep 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c7b6e0d15e34",
-      "title": "From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot",
-      "url": "https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware",
-      "date": "Wed, 17 Jun 2026 10:18:05 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "1a8cd099cf1e",
       "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
       "url": "https://openai.com/index/ai-chemist-improves-reaction",
@@ -2798,35 +1838,11 @@
       ]
     },
     {
-      "id": "64d6b4cbeaac",
-      "title": "GLM-5.2: Built for Long-Horizon Tasks",
-      "url": "https://huggingface.co/blog/zai-org/glm-52-blog",
-      "date": "Wed, 17 Jun 2026 09:01:25 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "0088b6645875",
       "title": "Introducing LifeSciBench",
       "url": "https://openai.com/index/introducing-life-sci-bench",
       "date": "Wed, 17 Jun 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "da3c81662bdd",
-      "title": "Agentic Resource Discovery: Let agents search",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery-launch",
-      "date": "Wed, 17 Jun 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2851,18 +1867,6 @@
       "url": "https://openai.com/index/prover-verifier-games-improve-legibility",
       "date": "Wed, 17 Jul 2024 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c3700f1b4c8b",
-      "title": "The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-evaluation-recipe",
-      "date": "Wed, 17 Dec 2025 13:22:18 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2899,18 +1903,6 @@
       "url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
       "date": "Wed, 17 Dec 2025 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "24b294e41f0c",
-      "title": "A Gentle Introduction to 8-bit Matrix Multiplication for transformers at scale using transformers, accelerate and bitsandbytes",
-      "url": "https://huggingface.co/blog/hf-bitsandbytes-integration",
-      "date": "Wed, 17 Aug 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -2990,59 +1982,11 @@
       ]
     },
     {
-      "id": "cf26cd625d40",
-      "title": "Fixing Gradient Accumulation",
-      "url": "https://huggingface.co/blog/gradient_accumulation",
-      "date": "Wed, 16 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "ebdaaac7f0ae",
       "title": "AI and compute",
       "url": "https://openai.com/index/ai-and-compute",
       "date": "Wed, 16 May 2018 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "0038399443d8",
-      "title": "Accelerate BERT inference with Hugging Face Transformers and AWS Inferentia",
-      "url": "https://huggingface.co/blog/bert-inferentia-sagemaker",
-      "date": "Wed, 16 Mar 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e50624bbe8c5",
-      "title": "Image search with 🤗 datasets",
-      "url": "https://huggingface.co/blog/image-search-datasets",
-      "date": "Wed, 16 Mar 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "f05412c1b146",
-      "title": "Ettin Suite: SoTA Paired Encoders and Decoders",
-      "url": "https://huggingface.co/blog/ettin",
-      "date": "Wed, 16 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3254,11 +2198,11 @@
       ]
     },
     {
-      "id": "2f081a663d68",
-      "title": "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
-      "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
-      "date": "Wed, 16 Apr 2025 10:10:58 GMT",
-      "source": "Hugging Face Blog",
+      "id": "4ca3a7340a2c",
+      "title": "Introducing OpenAI o3 and o4-mini",
+      "url": "https://openai.com/index/introducing-o3-and-o4-mini",
+      "date": "Wed, 16 Apr 2025 10:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3269,18 +2213,6 @@
       "id": "3142953457b6",
       "title": "Thinking with images",
       "url": "https://openai.com/index/thinking-with-images",
-      "date": "Wed, 16 Apr 2025 10:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4ca3a7340a2c",
-      "title": "Introducing OpenAI o3 and o4-mini",
-      "url": "https://openai.com/index/introducing-o3-and-o4-mini",
       "date": "Wed, 16 Apr 2025 10:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -3302,42 +2234,6 @@
       ]
     },
     {
-      "id": "558b9bab313e",
-      "title": "17 Reasons Why Gradio Isn't Just Another UI Library",
-      "url": "https://huggingface.co/blog/why-gradio-stands-out",
-      "date": "Wed, 16 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "08f2b1f53bd6",
-      "title": "Cohere on Hugging Face Inference Providers 🔥",
-      "url": "https://huggingface.co/blog/inference-providers-cohere",
-      "date": "Wed, 16 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "03d40b49767c",
-      "title": "Introducing HELMET: Holistically Evaluating Long-context Language Models",
-      "url": "https://huggingface.co/blog/helmet",
-      "date": "Wed, 16 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "ad3a57dd3e76",
       "title": "Plex Coffee delivers fast, personal service with ChatGPT",
       "url": "https://openai.com/index/plex-coffee",
@@ -3350,47 +2246,11 @@
       ]
     },
     {
-      "id": "fa7693063922",
-      "title": "Get your VLM running in 3 simple steps on Intel CPUs",
-      "url": "https://huggingface.co/blog/openvino-vlm",
-      "date": "Wed, 15 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "ef7690de85d7",
       "title": "Emergence of grounded compositional language in multi-agent populations",
       "url": "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations",
       "date": "Wed, 15 Mar 2017 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "f99861b1cc60",
-      "title": "Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration",
-      "url": "https://huggingface.co/blog/intel",
-      "date": "Wed, 15 Jun 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5c8332d4091e",
-      "title": "Model Routing Is Simple. Until It Isn’t.",
-      "url": "https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt",
-      "date": "Wed, 15 Jul 2026 17:27:01 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3422,30 +2282,6 @@
       ]
     },
     {
-      "id": "210f6726bf4a",
-      "title": "Welcome Inkling by Thinking Machines",
-      "url": "https://huggingface.co/blog/thinkingmachines-inkling",
-      "date": "Wed, 15 Jul 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5d7569c2afe3",
-      "title": "Introducing Real World VoiceEQ: Measuring the human quality of voice AI",
-      "url": "https://huggingface.co/blog/real-world-voiceeq",
-      "date": "Wed, 15 Jul 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "ba02d4c89f83",
       "title": "Partnering with Axios expands OpenAI’s work with the news industry",
       "url": "https://openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry",
@@ -3458,83 +2294,11 @@
       ]
     },
     {
-      "id": "0d548ece63ac",
-      "title": "Train 400x faster Static Embedding Models with Sentence Transformers",
-      "url": "https://huggingface.co/blog/static-embeddings",
-      "date": "Wed, 15 Jan 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8ba5fb1cc2cc",
-      "title": "Zero-shot image-to-text generation with BLIP-2",
-      "url": "https://huggingface.co/blog/blip-2",
-      "date": "Wed, 15 Feb 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d97787bc365a",
-      "title": "Why we’re switching to Hugging Face Inference Endpoints, and maybe you should too",
-      "url": "https://huggingface.co/blog/mantis-case-study",
-      "date": "Wed, 15 Feb 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8c0749f38ea4",
-      "title": "Perceiver IO: a scalable, fully-attentional model that works on any modality",
-      "url": "https://huggingface.co/blog/perceiver",
-      "date": "Wed, 15 Dec 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b96c649f09f8",
-      "title": "Inside VAKRA: Reasoning, Tool Use, and Failure Modes of Agents",
-      "url": "https://huggingface.co/blog/ibm-research/vakra-benchmark-analysis",
-      "date": "Wed, 15 Apr 2026 12:07:25 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "f5300dfb721c",
       "title": "The next evolution of the Agents SDK",
       "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
       "date": "Wed, 15 Apr 2026 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3977e92d92e9",
-      "title": "Meet HoloTab by HCompany. Your AI browser companion.",
-      "url": "https://huggingface.co/blog/Hcompany/holotab",
-      "date": "Wed, 15 Apr 2026 09:25:20 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3614,18 +2378,6 @@
       ]
     },
     {
-      "id": "d37483b7664f",
-      "title": "Improving Hugging Face Model Access for Kaggle Users",
-      "url": "https://huggingface.co/blog/kaggle-integration",
-      "date": "Wed, 14 May 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "3b6563cf9ee9",
       "title": "Inside GPT-5 for Work",
       "url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
@@ -3674,47 +2426,11 @@
       ]
     },
     {
-      "id": "29e8af1e7432",
-      "title": "AMD Pervasive AI Developer Contest!",
-      "url": "https://huggingface.co/blog/amd_pervasive_developer_ai_contest",
-      "date": "Wed, 14 Feb 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "beacb686170d",
-      "title": "Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB",
-      "url": "https://huggingface.co/blog/habana-gaudi-2-benchmark",
-      "date": "Wed, 14 Dec 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "231a75fce4e7",
       "title": "Awakening Sleeping Beauties at The Met",
       "url": "https://openai.com/index/the-met-museum",
       "date": "Wed, 14 Aug 2024 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "dd67a12372ed",
-      "title": "A failed experiment: Infini-Attention, and why we should keep trying?",
-      "url": "https://huggingface.co/blog/infini-attention",
-      "date": "Wed, 14 Aug 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3734,47 +2450,11 @@
       ]
     },
     {
-      "id": "4778064e51de",
-      "title": "Introducing Würstchen: Fast Diffusion for Image Generation",
-      "url": "https://huggingface.co/blog/wuerstchen",
-      "date": "Wed, 13 Sep 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4ada63012e91",
-      "title": "Fine-tuning Llama 2 70B using PyTorch FSDP",
-      "url": "https://huggingface.co/blog/ram-efficient-pytorch-fsdp",
-      "date": "Wed, 13 Sep 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "d6157e2d1ce0",
       "title": "Learning with opponent-learning awareness",
       "url": "https://openai.com/index/learning-with-opponent-learning-awareness",
       "date": "Wed, 13 Sep 2017 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ace0248a5120",
-      "title": "Fine tuning CLIP with Remote Sensing (Satellite) images and captions",
-      "url": "https://huggingface.co/blog/fine-tune-clip-rsicd",
-      "date": "Wed, 13 Oct 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3818,9 +2498,9 @@
       ]
     },
     {
-      "id": "3b4bc5df89bd",
-      "title": "Saving lives with AI health coaching",
-      "url": "https://openai.com/index/healthify",
+      "id": "3735d25a0249",
+      "title": "Global news partnerships: Le Monde and Prisa Media",
+      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
       "date": "Wed, 13 Mar 2024 07:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -3830,9 +2510,9 @@
       ]
     },
     {
-      "id": "3735d25a0249",
-      "title": "Global news partnerships: Le Monde and Prisa Media",
-      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+      "id": "3b4bc5df89bd",
+      "title": "Saving lives with AI health coaching",
+      "url": "https://openai.com/index/healthify",
       "date": "Wed, 13 Mar 2024 07:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -3854,35 +2534,11 @@
       ]
     },
     {
-      "id": "ea94aa23d521",
-      "title": "Building a Playlist Generator with Sentence Transformers",
-      "url": "https://huggingface.co/blog/playlist-generator",
-      "date": "Wed, 13 Jul 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "8667103d7318",
       "title": "Partnership with Axel Springer to deepen beneficial use of AI in journalism",
       "url": "https://openai.com/index/axel-springer-partnership",
       "date": "Wed, 13 Dec 2023 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "26e569ef8845",
-      "title": "Arm & ExecuTorch 0.7: Bringing Generative AI to the masses",
-      "url": "https://huggingface.co/blog/Arm/executorch-0-dot-7",
-      "date": "Wed, 13 Aug 2025 14:55:10 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -3914,30 +2570,6 @@
       ]
     },
     {
-      "id": "db12f8d450ac",
-      "title": "Machine Learning Experts - Lewis Tunstall",
-      "url": "https://huggingface.co/blog/lewis-tunstall-interview",
-      "date": "Wed, 13 Apr 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "07acdbfb4d87",
-      "title": "Optimization story: Bloom inference",
-      "url": "https://huggingface.co/blog/bloom-inference-optimization",
-      "date": "Wed, 12 Oct 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b63d54501777",
       "title": "Neuro drives national retail wins with ChatGPT Business",
       "url": "https://openai.com/index/neurogum",
@@ -3962,9 +2594,9 @@
       ]
     },
     {
-      "id": "454c47988229",
-      "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
-      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
+      "id": "bc8a3ff5ec4f",
+      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+      "url": "https://openai.com/index/gpt-5-1",
       "date": "Wed, 12 Nov 2025 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -3974,9 +2606,9 @@
       ]
     },
     {
-      "id": "bc8a3ff5ec4f",
-      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
-      "url": "https://openai.com/index/gpt-5-1",
+      "id": "454c47988229",
+      "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
+      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
       "date": "Wed, 12 Nov 2025 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -3998,95 +2630,11 @@
       ]
     },
     {
-      "id": "d778d4209918",
-      "title": "Welcome Gemma 3: Google's all new multimodal, multilingual, long context open LLM",
-      "url": "https://huggingface.co/blog/gemma3",
-      "date": "Wed, 12 Mar 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b3c7ceee1b7e",
-      "title": "Diffusers welcomes Stable Diffusion 3",
-      "url": "https://huggingface.co/blog/sd3",
-      "date": "Wed, 12 Jun 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "86bfd3a15752",
-      "title": "Putting RL back in RLHF",
-      "url": "https://huggingface.co/blog/putting_rl_back_in_rlhf_with_rloo",
-      "date": "Wed, 12 Jun 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8cd4680c91aa",
-      "title": "Boosting Wav2Vec2 with n-grams in 🤗 Transformers",
-      "url": "https://huggingface.co/blog/wav2vec2-with-ngram",
-      "date": "Wed, 12 Jan 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "a03d9320e209",
       "title": "Sharing the latest Model Spec",
       "url": "https://openai.com/index/sharing-the-latest-model-spec",
       "date": "Wed, 12 Feb 2025 13:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "11a459cba1bd",
-      "title": "From Chunks to Blocks: Accelerating Uploads and Downloads on the Hub",
-      "url": "https://huggingface.co/blog/from-chunks-to-blocks",
-      "date": "Wed, 12 Feb 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8cdb587091e2",
-      "title": "Build awesome datasets for video generation",
-      "url": "https://huggingface.co/blog/vid_ds_scripts",
-      "date": "Wed, 12 Feb 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e43158037a35",
-      "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
-      "url": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
-      "date": "Wed, 12 Aug 2026 16:14:36 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4111,18 +2659,6 @@
       "url": "https://openai.com/index/ringcentral",
       "date": "Wed, 12 Aug 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9717f0d8e26d",
-      "title": "Creating Privacy Preserving AI with Substra",
-      "url": "https://huggingface.co/blog/owkin-substra",
-      "date": "Wed, 12 Apr 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4166,9 +2702,9 @@
       ]
     },
     {
-      "id": "53bcf69818b7",
-      "title": "Competitive self-play",
-      "url": "https://openai.com/index/competitive-self-play",
+      "id": "f99576edbd30",
+      "title": "Meta-learning for wrestling",
+      "url": "https://openai.com/index/meta-learning-for-wrestling",
       "date": "Wed, 11 Oct 2017 07:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -4178,9 +2714,9 @@
       ]
     },
     {
-      "id": "f99576edbd30",
-      "title": "Meta-learning for wrestling",
-      "url": "https://openai.com/index/meta-learning-for-wrestling",
+      "id": "53bcf69818b7",
+      "title": "Competitive self-play",
+      "url": "https://openai.com/index/competitive-self-play",
       "date": "Wed, 11 Oct 2017 07:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -4274,30 +2810,6 @@
       ]
     },
     {
-      "id": "eef629563e73",
-      "title": "Post-Training Isaac GR00T N1.5 for LeRobot SO-101 Arm",
-      "url": "https://huggingface.co/blog/nvidia/gr00t-n1-5-so101-tuning",
-      "date": "Wed, 11 Jun 2025 18:27:22 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "512319b1230a",
-      "title": "Introducing Training Cluster as a Service - a new collaboration with NVIDIA",
-      "url": "https://huggingface.co/blog/nvidia-training-cluster",
-      "date": "Wed, 11 Jun 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b6b9f2e3742e",
       "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
       "url": "https://openai.com/index/forecasting-misuse",
@@ -4315,30 +2827,6 @@
       "url": "https://openai.com/index/harness-engineering",
       "date": "Wed, 11 Feb 2026 09:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d77d2b6a5a69",
-      "title": "Fine-tune Any LLM from the Hugging Face Hub with Together AI",
-      "url": "https://huggingface.co/blog/togethercomputer/together-ft",
-      "date": "Wed, 10 Sep 2025 17:04:36 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5753123a75d6",
-      "title": "Jupyter Agents: training LLMs to reason with notebooks",
-      "url": "https://huggingface.co/blog/jupyter-agent-2",
-      "date": "Wed, 10 Sep 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4394,58 +2882,10 @@
       ]
     },
     {
-      "id": "ce8a3850f741",
-      "title": "Announcing New Hugging Face and KerasHub integration",
-      "url": "https://huggingface.co/blog/keras-hub-integration",
-      "date": "Wed, 10 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "75c5f10fb2ab",
-      "title": "Experimenting with Automatic PII Detection on the Hub using Presidio",
-      "url": "https://huggingface.co/blog/presidio-pii-detection",
-      "date": "Wed, 10 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3fa6b5609f8e",
-      "title": "Preference Optimization for Vision Language Models",
-      "url": "https://huggingface.co/blog/dpo_vlm",
-      "date": "Wed, 10 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "8163f038f67e",
       "title": "Why responsible AI development needs cooperation on safety",
       "url": "https://openai.com/index/cooperation-on-safety",
       "date": "Wed, 10 Jul 2019 07:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2b5724e563f2",
-      "title": "Introducing the GPT Store",
-      "url": "https://openai.com/index/introducing-the-gpt-store",
-      "date": "Wed, 10 Jan 2024 08:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -4466,23 +2906,11 @@
       ]
     },
     {
-      "id": "eec7c5c34b54",
-      "title": "Make LLM Fine-tuning 2x faster with Unsloth and 🤗 TRL",
-      "url": "https://huggingface.co/blog/unsloth-trl",
-      "date": "Wed, 10 Jan 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "335ba6bcb0ab",
-      "title": "Retrieval Augmented Generation with Huggingface Transformers and Ray",
-      "url": "https://huggingface.co/blog/ray-rag",
-      "date": "Wed, 10 Feb 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "2b5724e563f2",
+      "title": "Introducing the GPT Store",
+      "url": "https://openai.com/index/introducing-the-gpt-store",
+      "date": "Wed, 10 Jan 2024 08:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4507,30 +2935,6 @@
       "url": "https://openai.com/index/new-and-improved-content-moderation-tooling",
       "date": "Wed, 10 Aug 2022 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "6241676fa738",
-      "title": "Train and Fine-Tune Sentence Transformers Models",
-      "url": "https://huggingface.co/blog/how-to-train-sentence-transformers",
-      "date": "Wed, 10 Aug 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "0dba80b5e129",
-      "title": "Making thousands of open LLMs bloom in the Vertex AI Model Garden",
-      "url": "https://huggingface.co/blog/google-cloud-model-garden",
-      "date": "Wed, 10 Apr 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4574,71 +2978,11 @@
       ]
     },
     {
-      "id": "cc077c9dbc9e",
-      "title": "Welcome, Gradio 5",
-      "url": "https://huggingface.co/blog/gradio-5",
-      "date": "Wed, 09 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "14e23972d8dc",
-      "title": "Scaling AI-based Data Processing with Hugging Face + Dask",
-      "url": "https://huggingface.co/blog/dask-scaling",
-      "date": "Wed, 09 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "a795b153e281",
       "title": "RL²: Fast reinforcement learning via slow reinforcement learning",
       "url": "https://openai.com/index/rl2",
       "date": "Wed, 09 Nov 2016 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e87daea5645e",
-      "title": "Reachy Mini - The Open-Source Robot for Today's and Tomorrow's AI Builders",
-      "url": "https://huggingface.co/blog/reachy-mini",
-      "date": "Wed, 09 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c813e0eae594",
-      "title": "Creating custom kernels for the AMD MI300",
-      "url": "https://huggingface.co/blog/mi300kernels",
-      "date": "Wed, 09 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "14385d65a9a8",
-      "title": "Upskill your LLMs With Gradio MCP Servers",
-      "url": "https://huggingface.co/blog/gradio-mcp-servers",
-      "date": "Wed, 09 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4706,47 +3050,11 @@
       ]
     },
     {
-      "id": "2f3f4f79be72",
-      "title": "Optimizing Bark using 🤗 Transformers",
-      "url": "https://huggingface.co/blog/optimizing-bark",
-      "date": "Wed, 09 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "7cf03a0cbfb2",
-      "title": "Deploying Hugging Face Models with BentoML: DeepFloyd IF in Action",
-      "url": "https://huggingface.co/blog/deploy-deepfloydif-using-bentoml",
-      "date": "Wed, 09 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "49e301a600aa",
       "title": "OpenAI Pioneers Program",
       "url": "https://openai.com/index/openai-pioneers-program",
       "date": "Wed, 09 Apr 2025 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3a06bd98cde3",
-      "title": "Hugging Face and Cloudflare Partner to Make Real-Time Speech and Video Seamless with FastRTC",
-      "url": "https://huggingface.co/blog/fastrtc-cloudflare",
-      "date": "Wed, 09 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4850,47 +3158,11 @@
       ]
     },
     {
-      "id": "f2a3364a10eb",
-      "title": "Native-speed vLLM transformers modeling backend",
-      "url": "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
-      "date": "Wed, 08 Jul 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8bef77dc92a2",
-      "title": "Speech Synthesis, Recognition, and More With SpeechT5",
-      "url": "https://huggingface.co/blog/speecht5",
-      "date": "Wed, 08 Feb 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "e6dc73314792",
       "title": "Adversarial attacks on neural network policies",
       "url": "https://openai.com/index/adversarial-attacks-on-neural-network-policies",
       "date": "Wed, 08 Feb 2017 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "0fe203863132",
-      "title": "Training CodeParrot 🦜 from Scratch",
-      "url": "https://huggingface.co/blog/codeparrot",
-      "date": "Wed, 08 Dec 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -4915,30 +3187,6 @@
       "url": "https://openai.com/index/introducing-child-safety-blueprint",
       "date": "Wed, 08 Apr 2026 05:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "aa892ef06770",
-      "title": "Safetensors is Joining the PyTorch Foundation",
-      "url": "https://huggingface.co/blog/safetensors-joins-pytorch-foundation",
-      "date": "Wed, 08 Apr 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "53596c39bb49",
-      "title": "How to train a Language Model with Megatron-LM",
-      "url": "https://huggingface.co/blog/megatron-training",
-      "date": "Wed, 07 Sep 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5078,18 +3326,6 @@
       ]
     },
     {
-      "id": "d1f39409fbed",
-      "title": "DuckDB: analyze 50,000+ datasets stored on the Hugging Face Hub",
-      "url": "https://huggingface.co/blog/hub-duckdb",
-      "date": "Wed, 07 Jun 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b85d24ec2d16",
       "title": "Evaluating large language models trained on code",
       "url": "https://openai.com/index/evaluating-large-language-models-trained-on-code",
@@ -5162,30 +3398,6 @@
       ]
     },
     {
-      "id": "7b97e59748fc",
-      "title": "Spread Your Wings: Falcon 180B is here",
-      "url": "https://huggingface.co/blog/falcon-180b",
-      "date": "Wed, 06 Sep 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "08c10eedccbd",
-      "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
-      "date": "Wed, 06 May 2026 19:06:55 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "9195cc0cde7d",
       "title": "How ChatGPT learns about the world while protecting privacy",
       "url": "https://openai.com/index/how-chatgpt-protects-privacy",
@@ -5210,9 +3422,9 @@
       ]
     },
     {
-      "id": "bdecd9008a33",
-      "title": "Introducing ChatGPT Futures: Class of 2026",
-      "url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
+      "id": "94f58b450581",
+      "title": "How frontier firms are pulling ahead",
+      "url": "https://openai.com/index/introducing-b2b-signals",
       "date": "Wed, 06 May 2026 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -5234,23 +3446,11 @@
       ]
     },
     {
-      "id": "94f58b450581",
-      "title": "How frontier firms are pulling ahead",
-      "url": "https://openai.com/index/introducing-b2b-signals",
+      "id": "bdecd9008a33",
+      "title": "Introducing ChatGPT Futures: Class of 2026",
+      "url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
       "date": "Wed, 06 May 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "351d00366b56",
-      "title": "Adding Benchmaxxer Repellant to the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/open-asr-leaderboard-private-data",
-      "date": "Wed, 06 May 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5306,18 +3506,6 @@
       ]
     },
     {
-      "id": "1e4ee04e3a91",
-      "title": "SetFitABSA: Few-Shot Aspect Based Sentiment Analysis using SetFit",
-      "url": "https://huggingface.co/blog/setfit-absa",
-      "date": "Wed, 06 Dec 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b32e109c065f",
       "title": "Block-sparse GPU kernels",
       "url": "https://openai.com/index/block-sparse-gpu-kernels",
@@ -5347,18 +3535,6 @@
       "url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
       "date": "Wed, 06 Aug 2025 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "7a75a85fc278",
-      "title": "Japanese Stable Diffusion",
-      "url": "https://huggingface.co/blog/japanese-stable-diffusion",
-      "date": "Wed, 05 Oct 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5402,35 +3578,11 @@
       ]
     },
     {
-      "id": "15fee2ff81fa",
-      "title": "Introducing NPC-Playground, a 3D playground to interact with LLM-powered NPCs",
-      "url": "https://huggingface.co/blog/npc-gigax-cubzh",
-      "date": "Wed, 05 Jun 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "8de6852bf4a4",
       "title": "OpenAI Robotics Symposium 2019",
       "url": "https://openai.com/index/symposium-2019",
       "date": "Wed, 05 Jun 2019 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "1b7b00c2e352",
-      "title": "Making ML-powered web games with Transformers.js",
-      "url": "https://huggingface.co/blog/ml-web-games",
-      "date": "Wed, 05 Jul 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5467,42 +3619,6 @@
       "url": "https://openai.com/index/our-approach-to-ai-safety",
       "date": "Wed, 05 Apr 2023 07:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "cbeb56f8cba2",
-      "title": "StackLLaMA: A hands-on guide to train LLaMA with RLHF",
-      "url": "https://huggingface.co/blog/stackllama",
-      "date": "Wed, 05 Apr 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c5d79a724b44",
-      "title": "Hugging Face partners with TruffleHog to Scan for Secrets",
-      "url": "https://huggingface.co/blog/trufflesecurity-partnership",
-      "date": "Wed, 04 Sep 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "6aac1dfdefb1",
-      "title": "Accelerating over 130,000 Hugging Face models with ONNX Runtime",
-      "url": "https://huggingface.co/blog/ort-accelerating-hf-models",
-      "date": "Wed, 04 Oct 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5582,34 +3698,10 @@
       ]
     },
     {
-      "id": "d7afa1500cb2",
-      "title": "An Introduction to Deep Reinforcement Learning",
-      "url": "https://huggingface.co/blog/deep-rl-intro",
-      "date": "Wed, 04 May 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "3c9cf98258b7",
       "title": "Extending single-minus amplitudes to gravitons",
       "url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
       "date": "Wed, 04 Mar 2026 10:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "47744e1c25f2",
-      "title": "How Axios uses AI to help deliver high-impact local journalism",
-      "url": "https://openai.com/index/axios-allison-murphy",
-      "date": "Wed, 04 Mar 2026 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -5630,11 +3722,11 @@
       ]
     },
     {
-      "id": "c1930feaaf3c",
-      "title": "KV Cache from scratch in nanoVLM",
-      "url": "https://huggingface.co/blog/kv-cache",
-      "date": "Wed, 04 Jun 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "47744e1c25f2",
+      "title": "How Axios uses AI to help deliver high-impact local journalism",
+      "url": "https://openai.com/index/axios-allison-murphy",
+      "date": "Wed, 04 Mar 2026 00:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5678,18 +3770,6 @@
       ]
     },
     {
-      "id": "427732ac3009",
-      "title": "Community Evals: Because we're done trusting black-box leaderboards over the community",
-      "url": "https://huggingface.co/blog/community-evals",
-      "date": "Wed, 04 Feb 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "64c03056d5d5",
       "title": "OpenAI and Future partner on specialist content",
       "url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
@@ -5714,35 +3794,11 @@
       ]
     },
     {
-      "id": "2de32288fd32",
-      "title": "Rethinking LLM Evaluation with 3C3H: AraGen Benchmark and Leaderboard",
-      "url": "https://huggingface.co/blog/leaderboard-3c3h-aragen",
-      "date": "Wed, 04 Dec 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "bfb45dcad644",
       "title": "Introducing new capabilities to GPT-Rosalind",
       "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind",
       "date": "Wed, 03 Jun 2026 13:15:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "bc0be78cdc6b",
-      "title": "Direct Preference Optimization Beyond Chatbots",
-      "url": "https://huggingface.co/blog/Dharma-AI/direct-preference-optimization-beyond-chatbots",
-      "date": "Wed, 03 Jun 2026 12:55:11 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5786,30 +3842,6 @@
       ]
     },
     {
-      "id": "799726310b5a",
-      "title": "Adding MCP Tools to Reachy Mini",
-      "url": "https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini",
-      "date": "Wed, 03 Jun 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "371f0181f2ef",
-      "title": "Accelerating Protein Language Model ProtST on Intel Gaudi 2",
-      "url": "https://huggingface.co/blog/intel-protein-language-model-protst",
-      "date": "Wed, 03 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b796c43e7637",
       "title": "OpenAI to acquire Neptune",
       "url": "https://openai.com/index/openai-to-acquire-neptune",
@@ -5846,30 +3878,6 @@
       ]
     },
     {
-      "id": "49a54ab77359",
-      "title": "Introducing the Private Hub: A New Way to Build With Machine Learning",
-      "url": "https://huggingface.co/blog/introducing-private-hub",
-      "date": "Wed, 03 Aug 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "6155c11d1237",
-      "title": "Blazing Fast SetFit Inference with 🤗 Optimum Intel on Xeon",
-      "url": "https://huggingface.co/blog/setfit-optimum-intel",
-      "date": "Wed, 03 Apr 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b07b0b2b4d66",
       "title": "ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT",
       "url": "https://openai.com/index/atv-big-air-tour",
@@ -5894,18 +3902,6 @@
       ]
     },
     {
-      "id": "8d01e22df81b",
-      "title": "Accelerate your models with 🤗 Optimum Intel and OpenVINO",
-      "url": "https://huggingface.co/blog/openvino",
-      "date": "Wed, 02 Nov 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b31e235b29de",
       "title": "Extensions and limitations of the neural GPU",
       "url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
@@ -5918,35 +3914,11 @@
       ]
     },
     {
-      "id": "4fb202f83886",
-      "title": "BERT 101 - State Of The Art NLP Model Explained",
-      "url": "https://huggingface.co/blog/bert-101",
-      "date": "Wed, 02 Mar 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b1f62ee416b1",
       "title": "Solving (some) formal math olympiad problems",
       "url": "https://openai.com/index/formal-math",
       "date": "Wed, 02 Feb 2022 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "fa7af7368d57",
-      "title": "Getting Started with Sentiment Analysis using Python",
-      "url": "https://huggingface.co/blog/sentiment-analysis-python",
-      "date": "Wed, 02 Feb 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6062,42 +4034,6 @@
       ]
     },
     {
-      "id": "8ccfb23824f1",
-      "title": "Huggy Lingo: Using Machine Learning to Improve Language Metadata on the Hugging Face Hub",
-      "url": "https://huggingface.co/blog/huggy-lingo",
-      "date": "Wed, 02 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ea6d02f522ef",
-      "title": "Towards Encrypted Large Language Models with FHE",
-      "url": "https://huggingface.co/blog/encrypted-llm",
-      "date": "Wed, 02 Aug 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "97306d3c3ace",
-      "title": "Efficient Request Queueing – Optimizing LLM Performance",
-      "url": "https://huggingface.co/blog/tngtech/llm-performance-request-queueing",
-      "date": "Wed, 02 Apr 2025 13:33:53 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "768bf4109baf",
       "title": "New commission to provide insight as OpenAI builds the world’s best-equipped nonprofit",
       "url": "https://openai.com/index/nonprofit-commission-guidance",
@@ -6146,6 +4082,18 @@
       ]
     },
     {
+      "id": "9c6276c956e0",
+      "title": "Cyber Operation: Russian-speaking malware tooling",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
+      "date": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
       "id": "6f47a8de778c",
       "title": "Operation “Nine–emdash Line”: Regional influence activity",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
@@ -6170,9 +4118,9 @@
       ]
     },
     {
-      "id": "ccc2e1335b03",
-      "title": "Scam operations: Online fraud networks",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+      "id": "b63194cca71d",
+      "title": "Cyber Operation: Korean-language malware support",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
       "date": "Wed, 01 Oct 2025 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -6206,58 +4154,10 @@
       ]
     },
     {
-      "id": "b63194cca71d",
-      "title": "Cyber Operation: Korean-language malware support",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
+      "id": "ccc2e1335b03",
+      "title": "Scam operations: Online fraud networks",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
       "date": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9c6276c956e0",
-      "title": "Cyber Operation: Russian-speaking malware tooling",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
-      "date": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "2b9a9034c5e0",
-      "title": "Introducing RTEB: A New Standard for Retrieval Evaluation",
-      "url": "https://huggingface.co/blog/rteb",
-      "date": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c3cc9c82049b",
-      "title": "\"Bad Grammar\": Russian-linked Telegram comment activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
-      "date": "Wed, 01 May 2024 00:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "f62995dc1fd1",
-      "title": "Operation \"Zero Zeno\": Israel-linked influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno",
-      "date": "Wed, 01 May 2024 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -6290,6 +4190,18 @@
       ]
     },
     {
+      "id": "c3cc9c82049b",
+      "title": "\"Bad Grammar\": Russian-linked Telegram comment activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
+      "date": "Wed, 01 May 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
       "id": "49b303d6c952",
       "title": "Operation \"Doppelganger\": Russian influence activity targeting Ukraine",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
@@ -6302,35 +4214,11 @@
       ]
     },
     {
-      "id": "95e5799cfb4f",
-      "title": "Powerful ASR + diarization + speculative decoding with Hugging Face Inference Endpoints",
-      "url": "https://huggingface.co/blog/asr-diarization",
+      "id": "f62995dc1fd1",
+      "title": "Operation \"Zero Zeno\": Israel-linked influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno",
       "date": "Wed, 01 May 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8c475815b8e5",
-      "title": "How Hugging Face Accelerated Development of Witty Works Writing Assistant",
-      "url": "https://huggingface.co/blog/classification-use-cases",
-      "date": "Wed, 01 Mar 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "b7f49b2bc148",
-      "title": "Hugging Face and Cerebras bring Gemma 4 to real-time voice AI",
-      "url": "https://huggingface.co/blog/cerebras-gemma4-voice-ai",
-      "date": "Wed, 01 Jul 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6350,47 +4238,11 @@
       ]
     },
     {
-      "id": "427e27dd0160",
-      "title": "Falcon Perception",
-      "url": "https://huggingface.co/blog/tiiuae/falcon-perception",
-      "date": "Wed, 01 Apr 2026 07:13:20 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "a9b4cf584547",
       "title": "Gradient Labs gives every bank customer an AI account manager",
       "url": "https://openai.com/index/gradient-labs",
       "date": "Wed, 01 Apr 2026 02:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "60fb05c77980",
-      "title": "Any Custom Frontend with Gradio's Backend",
-      "url": "https://huggingface.co/blog/introducing-gradio-server",
-      "date": "Wed, 01 Apr 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3984d84784ef",
-      "title": "Granite 4.0 3B Vision: Compact Multimodal Intelligence for Enterprise Documents",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-4-vision",
-      "date": "Tue, 31 Mar 2026 15:10:41 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6410,47 +4262,11 @@
       ]
     },
     {
-      "id": "9a29ebd2d423",
-      "title": "Training mRNA Language Models Across 25 Species for $165",
-      "url": "https://huggingface.co/blog/OpenMed/training-mrna-models-25-species",
-      "date": "Tue, 31 Mar 2026 08:23:44 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "1f5256fffe0b",
-      "title": "TRL v1.0: Post-Training Library Built to Move with the Field",
-      "url": "https://huggingface.co/blog/trl-v1",
-      "date": "Tue, 31 Mar 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "52f1f6c6f120",
       "title": "New AI classifier for indicating AI-written text",
       "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
       "date": "Tue, 31 Jan 2023 08:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c0002ff17b40",
-      "title": "Introducing smolagents: simple agents that write actions in code.",
-      "url": "https://huggingface.co/blog/smolagents",
-      "date": "Tue, 31 Dec 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6506,42 +4322,6 @@
       ]
     },
     {
-      "id": "483ba7e4ba24",
-      "title": "Getting Started with Hugging Face Transformers for IPUs with Optimum",
-      "url": "https://huggingface.co/blog/graphcore-getting-started",
-      "date": "Tue, 30 Nov 2021 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8654826289ec",
-      "title": "ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration",
-      "url": "https://huggingface.co/blog/ibm-research/scarfbench",
-      "date": "Tue, 30 Jun 2026 18:32:50 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d7f8db1c666b",
-      "title": "Why Specialization Is Inevitable",
-      "url": "https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable",
-      "date": "Tue, 30 Jun 2026 14:39:11 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "fb435a036a32",
       "title": "How ChatGPT adoption has expanded",
       "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
@@ -6554,9 +4334,9 @@
       ]
     },
     {
-      "id": "200e6c5f82a0",
-      "title": "Inside Genebench-Pro",
-      "url": "https://openai.com/index/genebench-pro/case-studies",
+      "id": "3c923494434c",
+      "title": "Introducing GeneBench-Pro",
+      "url": "https://openai.com/index/introducing-genebench-pro",
       "date": "Tue, 30 Jun 2026 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
@@ -6578,59 +4358,11 @@
       ]
     },
     {
-      "id": "3c923494434c",
-      "title": "Introducing GeneBench-Pro",
-      "url": "https://openai.com/index/introducing-genebench-pro",
+      "id": "200e6c5f82a0",
+      "title": "Inside Genebench-Pro",
+      "url": "https://openai.com/index/genebench-pro/case-studies",
       "date": "Tue, 30 Jun 2026 00:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3f0a56fa7011",
-      "title": "Featuring Every Eval Ever Results on Hugging Face Model Pages",
-      "url": "https://huggingface.co/blog/eee-community-evals",
-      "date": "Tue, 30 Jun 2026 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3325cdf523c5",
-      "title": "Memory-efficient Diffusion Transformers with Quanto and Diffusers",
-      "url": "https://huggingface.co/blog/quanto-diffusers",
-      "date": "Tue, 30 Jul 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9ae7718ba6bd",
-      "title": "Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding",
-      "url": "https://huggingface.co/blog/intel-starcoder-quantization",
-      "date": "Tue, 30 Jan 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "0fabd0d5bc12",
-      "title": "Improving Prompt Consistency with Structured Generations",
-      "url": "https://huggingface.co/blog/evaluation-structured-outputs",
-      "date": "Tue, 30 Apr 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6698,47 +4430,11 @@
       ]
     },
     {
-      "id": "c98db2a68298",
-      "title": "Universal Assisted Generation: Faster Decoding with Any Assistant Model",
-      "url": "https://huggingface.co/blog/universal_assisted_generation",
-      "date": "Tue, 29 Oct 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "a98bf1b74312",
-      "title": "We are hiring interns!",
-      "url": "https://huggingface.co/blog/interns-2023",
-      "date": "Tue, 29 Nov 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "133ed4f2ba22",
       "title": "Introducing study mode in ChatGPT",
       "url": "https://openai.com/index/chatgpt-study-mode",
       "date": "Tue, 29 Jul 2025 10:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "12966bb6e2ce",
-      "title": "Introducing Trackio: A Lightweight Experiment Tracking Library from Hugging Face",
-      "url": "https://huggingface.co/blog/trackio",
-      "date": "Tue, 29 Jul 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6770,59 +4466,11 @@
       ]
     },
     {
-      "id": "8a876fdba7ae",
-      "title": "Welcoming Llama Guard 4 on Hugging Face Hub",
-      "url": "https://huggingface.co/blog/llama-guard-4",
-      "date": "Tue, 29 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "1c8c50279833",
-      "title": "Introducing AutoRound: Intel’s Advanced Quantization for LLMs and VLMs",
-      "url": "https://huggingface.co/blog/autoround",
-      "date": "Tue, 29 Apr 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "ff11da33a298",
-      "title": "How to Build a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac for Healthcare",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-isaac-for-healthcare",
-      "date": "Tue, 28 Oct 2025 20:42:35 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "6b53b6f6f17e",
       "title": "Advancing organizational transformation for business innovation",
       "url": "https://openai.com/index/dai-nippon-printing",
       "date": "Tue, 28 Oct 2025 17:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "4017c40e0dd6",
-      "title": "Granite 4.0 Nano: Just how small can you go?",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-4-nano",
-      "date": "Tue, 28 Oct 2025 14:59:38 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6866,59 +4514,11 @@
       ]
     },
     {
-      "id": "7becb64208cc",
-      "title": "Voice Cloning with Consent",
-      "url": "https://huggingface.co/blog/voice-consent-gate",
-      "date": "Tue, 28 Oct 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "b390858fc4b3",
       "title": "OpenAI Board Forms Safety and Security Committee",
       "url": "https://openai.com/index/openai-board-forms-safety-and-security-committee",
       "date": "Tue, 28 May 2024 03:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "8511a0c16311",
-      "title": "Training and Finetuning Embedding Models with Sentence Transformers",
-      "url": "https://huggingface.co/blog/train-sentence-transformers",
-      "date": "Tue, 28 May 2024 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c67c2714f2ac",
-      "title": "Fast Inference on Large Language Models: BLOOMZ on Habana Gaudi2 Accelerator",
-      "url": "https://huggingface.co/blog/habana-gaudi-2-bloom",
-      "date": "Tue, 28 Mar 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "377d31abaa5d",
-      "title": "Accelerating Stable Diffusion Inference on Intel CPUs",
-      "url": "https://huggingface.co/blog/stable-diffusion-inference-intel",
-      "date": "Tue, 28 Mar 2023 00:00:00 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -6938,82 +4538,10 @@
       ]
     },
     {
-      "id": "019b89edd7ad",
-      "title": "Accelerate Large Model Training using DeepSpeed",
-      "url": "https://huggingface.co/blog/accelerate-deepspeed",
-      "date": "Tue, 28 Jun 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "3f50ec1ca4cd",
-      "title": "Announcing Evaluation on the Hub",
-      "url": "https://huggingface.co/blog/eval-on-the-hub",
-      "date": "Tue, 28 Jun 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "df22037e3e0f",
       "title": "Scientific computing in the age of agentic AI",
       "url": "https://openai.com/index/scientific-computing-agentic-ai",
       "date": "Tue, 28 Jul 2026 17:00:00 GMT",
-      "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "d89a573fd218",
-      "title": "Welcome to Inference Providers on the Hub 🔥",
-      "url": "https://huggingface.co/blog/inference-providers",
-      "date": "Tue, 28 Jan 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9094f8b217e1",
-      "title": "Open-R1: a fully open reproduction of DeepSeek-R1",
-      "url": "https://huggingface.co/blog/open-r1",
-      "date": "Tue, 28 Jan 2025 00:00:00 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5b7c46b20d14",
-      "title": "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence",
-      "date": "Tue, 28 Apr 2026 15:58:57 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "368128e6f281",
-      "title": "OpenAI models, Codex, and Managed Agents come to AWS",
-      "url": "https://openai.com/index/openai-on-aws",
-      "date": "Tue, 28 Apr 2026 00:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
@@ -7034,11 +4562,11 @@
       ]
     },
     {
-      "id": "fbfee9f42f0d",
-      "title": "How 🤗 Accelerate runs very large models thanks to PyTorch",
-      "url": "https://huggingface.co/blog/accelerate-large-models",
-      "date": "Tue, 27 Sep 2022 00:00:00 GMT",
-      "source": "Hugging Face Blog",
+      "id": "368128e6f281",
+      "title": "OpenAI models, Codex, and Managed Agents come to AWS",
+      "url": "https://openai.com/index/openai-on-aws",
+      "date": "Tue, 28 Apr 2026 00:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -7094,47 +4622,11 @@
       ]
     },
     {
-      "id": "c44613a2ec7f",
-      "title": "Architectural Choices in China's Open-Source AI Ecosystem: Building Beyond DeepSeek",
-      "url": "https://huggingface.co/blog/huggingface/one-year-since-the-deepseek-moment-blog-2",
-      "date": "Tue, 27 Jan 2026 15:01:45 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "5ba81dd8abe4",
-      "title": "Alyah ⭐️: Toward Robust Evaluation of Emirati Dialect Capabilities in Arabic LLMs",
-      "url": "https://huggingface.co/blog/tiiuae/emirati-benchmarks",
-      "date": "Tue, 27 Jan 2026 10:26:42 GMT",
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
       "id": "53560453084e",
       "title": "PVH reimagines the future of fashion with OpenAI",
       "url": "https://openai.com/index/pvh-future-of-fashion",
       "date": "Tue, 27 Jan 2026 06:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "9268bf078797",
-      "title": "Unlocking Agentic RL Training for GPT-OSS: A Practical Retrospective",
-      "url": "https://huggingface.co/blog/LinkedIn/gpt-oss-agentic-rl",
-      "date": "Tue, 27 Jan 2026 01:53:15 GMT",
-      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -7166,10 +4658,142 @@
       ]
     },
     {
-      "id": "f4586d321c53",
-      "title": "TTS Arena: Benchmarking Text-to-Speech Models in the Wild",
-      "url": "https://huggingface.co/blog/arena-tts",
-      "date": "Tue, 27 Feb 2024 00:00:00 GMT",
+      "id": "80f5e91fa576",
+      "title": "OpenAI Five Finals",
+      "url": "https://openai.com/index/openai-five-finals",
+      "date": "Tue, 26 Mar 2019 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d9653493518a",
+      "title": "Spinning Up in Deep RL: Workshop review",
+      "url": "https://openai.com/index/spinning-up-in-deep-rl-workshop-review",
+      "date": "Tue, 26 Feb 2019 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "df242e3d3177",
+      "title": "Helping people when they need it most",
+      "url": "https://openai.com/index/helping-people-when-they-need-it-most",
+      "date": "Tue, 26 Aug 2025 04:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4a780f2a4596",
+      "title": "Welcome, Pieter and Shivon!",
+      "url": "https://openai.com/index/welcome-pieter-and-shivon",
+      "date": "Tue, 26 Apr 2016 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "bd488ee6e84b",
+      "title": "Expanding data residency access to business customers worldwide",
+      "url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
+      "date": "Tue, 25 Nov 2025 22:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b0c37808a985",
+      "title": "Inside JetBrains—the company reshaping how the world writes code",
+      "url": "https://openai.com/index/jetbrains-2025",
+      "date": "Tue, 25 Nov 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6f9184c1fa88",
+      "title": "Introducing 4o Image Generation",
+      "url": "https://openai.com/index/introducing-4o-image-generation",
+      "date": "Tue, 25 Mar 2025 11:05:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "700d9823667c",
+      "title": "Addendum to GPT-4o System Card: 4o image generation",
+      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+      "date": "Tue, 25 Mar 2025 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3ba0084eaf44",
+      "title": "Automating 90% of finance and legal work with agents",
+      "url": "https://openai.com/index/hebbia",
+      "date": "Tue, 25 Mar 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7da9bf9e1cf5",
+      "title": "Introducing text and code embeddings",
+      "url": "https://openai.com/index/introducing-text-and-code-embeddings",
+      "date": "Tue, 25 Jan 2022 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e388114476e1",
+      "title": "Deep research System Card",
+      "url": "https://openai.com/index/deep-research-system-card",
+      "date": "Tue, 25 Feb 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "74043a2c13e4",
+      "title": "Granite 4.2 LLMs: How They're Built",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+      "date": "Tue, 25 Aug 2026 15:14:14 GMT",
       "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
@@ -7178,10 +4802,10 @@
       ]
     },
     {
-      "id": "2996ef917ff4",
-      "title": "Scaling robotics datasets with video encoding",
-      "url": "https://huggingface.co/blog/video-encoding",
-      "date": "Tue, 27 Aug 2024 00:00:00 GMT",
+      "id": "f6b26e55a489",
+      "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+      "date": "Tue, 25 Aug 2026 11:39:24 GMT",
       "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
@@ -7190,11 +4814,2387 @@
       ]
     },
     {
-      "id": "c5f0b26aa395",
-      "title": "Llama 2 on Amazon SageMaker a Benchmark",
-      "url": "https://huggingface.co/blog/llama-sagemaker-benchmark",
-      "date": "Tue, 26 Sep 2023 00:00:00 GMT",
+      "id": "829e237a888d",
+      "title": "The full stack behind abundant intelligence",
+      "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+      "date": "Tue, 25 Aug 2026 07:05:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9ad99bb5f40a",
+      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+      "url": "https://openai.com/index/jalapeno-first-results",
+      "date": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "da55f7d7bd9d",
+      "title": "Disrupting a new covert influence campaign from Russia",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+      "date": "Tue, 25 Aug 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "cfc376addf8c",
+      "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
+      "url": "https://openai.com/index/introducing-admin-plugin",
+      "date": "Tue, 25 Aug 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2983dbf79834",
+      "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+      "url": "https://huggingface.co/blog/gradio-workflow-guide",
+      "date": "Tue, 25 Aug 2026 00:00:00 GMT",
       "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "13286317bc85",
+      "title": "New ways to manage your data in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt",
+      "date": "Tue, 25 Apr 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9502d89ca4e4",
+      "title": "Introducing Verdi, an AI dev platform powered by GPT-4o",
+      "url": "https://openai.com/index/mercado-libre",
+      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3c6728c1bfd1",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "date": "Tue, 24 Nov 2026 13:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "f3aa9260f109",
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "date": "Tue, 24 Nov 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7a6462e387eb",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "99b93f3e1098",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ec442b764e04",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e91d745759ad",
+      "title": "Powering next generation applications with OpenAI Codex",
+      "url": "https://openai.com/index/codex-apps",
+      "date": "Tue, 24 May 2022 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5aac17e98eb6",
+      "title": "Helping developers build safer AI experiences for teens",
+      "url": "https://openai.com/index/teen-safety-policies-gpt-oss-safeguard",
+      "date": "Tue, 24 Mar 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "508e5e593345",
+      "title": "Update on the OpenAI Foundation",
+      "url": "https://openai.com/index/update-on-the-openai-foundation",
+      "date": "Tue, 24 Mar 2026 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "49a9730ea52b",
+      "title": "Powering product discovery in ChatGPT",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+      "date": "Tue, 24 Mar 2026 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "feaffe445117",
+      "title": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
+      "url": "https://openai.com/index/unify",
+      "date": "Tue, 24 Jun 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2ef2d61adeb4",
+      "title": "Arvind KC appointed Chief People Officer",
+      "url": "https://openai.com/index/arvind-kc-chief-people-officer",
+      "date": "Tue, 24 Feb 2026 13:40:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "201fb5865e32",
+      "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI datacenter sites",
+      "url": "https://openai.com/index/five-new-stargate-sites",
+      "date": "Tue, 23 Sep 2025 14:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7c36fb32c628",
+      "title": "How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery",
+      "url": "https://openai.com/index/gpt-5-immunology-mystery",
+      "date": "Tue, 23 Jun 2026 17:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6507bbb39777",
+      "title": "Helping build shared standards for advanced AI",
+      "url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
+      "date": "Tue, 23 Jun 2026 13:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0c794cbb255f",
+      "title": "How Omio is building the future of conversational travel",
+      "url": "https://openai.com/index/omio",
+      "date": "Tue, 23 Jun 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "aeb06c4d81f1",
+      "title": "Introducing more enterprise-grade features for API customers",
+      "url": "https://openai.com/index/more-enterprise-grade-features-for-api-customers",
+      "date": "Tue, 23 Apr 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "940f53cf38ca",
+      "title": "OpenAI’s commitment to child safety: adopting safety by design principles",
+      "url": "https://openai.com/index/child-safety-adopting-sbd-principles",
+      "date": "Tue, 23 Apr 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "a85fe38670fb",
+      "title": "Generative modeling with sparse transformers",
+      "url": "https://openai.com/index/sparse-transformer",
+      "date": "Tue, 23 Apr 2019 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b6b1e4118cdb",
+      "title": "Better prompt caching for GPT-6",
+      "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+      "date": "Tue, 22 Sep 2026 21:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3d48e529ad7a",
+      "title": "Introducing GPT-6 Sol and Luna",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "date": "Tue, 22 Sep 2026 18:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ce45d8dc0f6c",
+      "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
+      "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+      "date": "Tue, 22 Sep 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b4fb82cc1313",
+      "title": "Priorities and principles for effective third party assessments",
+      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+      "date": "Tue, 22 Sep 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2960c64a019e",
+      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+      "url": "https://huggingface.co/blog/evaleval-aisi",
+      "date": "Tue, 22 Sep 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "98acfe91fd30",
+      "title": "Transformers now runs llama.cpp quants",
+      "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+      "date": "Tue, 22 Sep 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "fb8ad85c459c",
+      "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+      "url": "https://huggingface.co/blog/omlx",
+      "date": "Tue, 22 Sep 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "55c35eefcb21",
+      "title": "OpenAI licenses GPT-3 technology to Microsoft",
+      "url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+      "date": "Tue, 22 Sep 2020 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "384d1a9d2035",
+      "title": "OpenAI and the Lenfest Institute AI Collaborative and Fellowship program",
+      "url": "https://openai.com/index/lenfest-institute",
+      "date": "Tue, 22 Oct 2024 06:05:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "aaa1cddeccd8",
+      "title": "Pioneering an AI clinical copilot with Penda Health",
+      "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+      "date": "Tue, 22 Jul 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "1f499c60214a",
+      "title": "Stargate advances with 4.5 GW partnership with Oracle",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
+      "date": "Tue, 22 Jul 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9debf0511dd0",
+      "title": "OpenAI’s new economic analysis",
+      "url": "https://openai.com/global-affairs/new-economic-analysis",
+      "date": "Tue, 22 Jul 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c4aac14feaec",
+      "title": "GPT-3.5 Turbo fine-tuning and API updates",
+      "url": "https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates",
+      "date": "Tue, 22 Aug 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3d4e9f5ad2ab",
+      "title": "Speak is personalizing language learning with AI",
+      "url": "https://openai.com/index/speak-connor-zwick",
+      "date": "Tue, 22 Apr 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "879524d306f7",
+      "title": "The Washington Post partners with OpenAI on search content",
+      "url": "https://openai.com/global-affairs/the-washington-post-partners-with-openai",
+      "date": "Tue, 22 Apr 2025 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b2399c0f7e15",
+      "title": "Continue your ChatGPT experience beyond WhatsApp",
+      "url": "https://openai.com/index/chatgpt-whatsapp-transition",
+      "date": "Tue, 21 Oct 2025 17:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "af40dc60f3bc",
+      "title": "Introducing ChatGPT Atlas, the browser with ChatGPT built in",
+      "url": "https://openai.com/index/introducing-chatgpt-atlas",
+      "date": "Tue, 21 Oct 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "cbc851fe0ee2",
+      "title": "OpenAI safety practices",
+      "url": "https://openai.com/index/openai-safety-update",
+      "date": "Tue, 21 May 2024 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "f0f460ff3761",
+      "title": "One-shot imitation learning",
+      "url": "https://openai.com/index/one-shot-imitation-learning",
+      "date": "Tue, 21 Mar 2017 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "33560eec3a69",
+      "title": "Concrete AI safety problems",
+      "url": "https://openai.com/index/concrete-ai-safety-problems",
+      "date": "Tue, 21 Jun 2016 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d42362617c64",
+      "title": "Introducing the ChatGPT for small business program",
+      "url": "https://openai.com/index/introducing-chatgpt-small-business-program",
+      "date": "Tue, 21 Jul 2026 17:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "20b0eb2d5c14",
+      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+      "date": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "40359dbf5a24",
+      "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC",
+      "url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
+      "date": "Tue, 21 Jul 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "87d22916dcc4",
+      "title": "Announcing The Stargate Project",
+      "url": "https://openai.com/index/announcing-the-stargate-project",
+      "date": "Tue, 21 Jan 2025 13:30:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "a412d5e50ab7",
+      "title": "Stargate Infrastructure",
+      "url": "https://openai.com/form/stargate-infrastructure",
+      "date": "Tue, 21 Jan 2025 13:30:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "84d8ed5de18a",
+      "title": "Introducing ChatGPT Images 2.0",
+      "url": "https://openai.com/index/introducing-chatgpt-images-2-0",
+      "date": "Tue, 21 Apr 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d9639e2fcb88",
+      "title": "Scaling Codex to enterprises worldwide",
+      "url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
+      "date": "Tue, 21 Apr 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b3fcb2e42d32",
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+      "url": "https://openai.com/index/ted-taylor-restaurant",
+      "date": "Tue, 20 Oct 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "a84b6a7bee5c",
+      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+      "url": "https://openai.com/index/terminal-x",
+      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "dbaa90254253",
+      "title": "OpenAI acquires Orchestra Bio",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "date": "Tue, 20 Oct 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "84cd8d44e982",
+      "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+      "url": "https://huggingface.co/blog/hf-torchtpu",
+      "date": "Tue, 20 Oct 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2596ff929aee",
+      "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+      "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+      "date": "Tue, 20 Oct 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3eb18e5ff7f2",
+      "title": "MPS in PyTorch 2.15",
+      "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+      "date": "Tue, 20 Oct 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d064fcc4066c",
+      "title": "Variance reduction for policy gradient with action-dependent factorized baselines",
+      "url": "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines",
+      "date": "Tue, 20 Mar 2018 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6ed9efa8b174",
+      "title": "Horizon 1000: Advancing AI for primary healthcare",
+      "url": "https://openai.com/index/horizon-1000",
+      "date": "Tue, 20 Jan 2026 21:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "90314fb861a5",
+      "title": "Stargate Community",
+      "url": "https://openai.com/index/stargate-community",
+      "date": "Tue, 20 Jan 2026 19:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "8fe35db9d836",
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+      "date": "Tue, 20 Jan 2026 05:45:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4628896343fc",
+      "title": "Our approach to age prediction",
+      "url": "https://openai.com/index/our-approach-to-age-prediction",
+      "date": "Tue, 20 Jan 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ec4689904d5d",
+      "title": "Preparing for malicious uses of AI",
+      "url": "https://openai.com/index/preparing-for-malicious-uses-of-ai",
+      "date": "Tue, 20 Feb 2018 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "abb33238d90c",
+      "title": "OpenAI supporters",
+      "url": "https://openai.com/index/openai-supporters",
+      "date": "Tue, 20 Feb 2018 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "62323fc1a4d0",
+      "title": "OpenAI partners with Condé Nast",
+      "url": "https://openai.com/index/conde-nast",
+      "date": "Tue, 20 Aug 2024 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c466e22a3647",
+      "title": "Fine-tuning now available for GPT-4o",
+      "url": "https://openai.com/index/gpt-4o-fine-tuning",
+      "date": "Tue, 20 Aug 2024 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "69b8a5bf75a0",
+      "title": "Putting AI to work at Upwork",
+      "url": "https://openai.com/index/upwork",
+      "date": "Tue, 20 Aug 2024 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b45afe9cdf74",
+      "title": "GPT-2: 6-month follow-up",
+      "url": "https://openai.com/index/gpt-2-6-month-follow-up",
+      "date": "Tue, 20 Aug 2019 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b97a4113a1e7",
+      "title": "OpenAI Red Teaming Network",
+      "url": "https://openai.com/index/red-teaming-network",
+      "date": "Tue, 19 Sep 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6c8896366812",
+      "title": "Rox goes “all in” on OpenAI",
+      "url": "https://openai.com/index/rox",
+      "date": "Tue, 19 Nov 2024 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e0640ad0320c",
+      "title": "Introducing OpenAI for Singapore",
+      "url": "https://openai.com/index/introducing-openai-for-singapore",
+      "date": "Tue, 19 May 2026 20:30:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4f1431164463",
+      "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
+      "url": "https://openai.com/index/advancing-content-provenance",
+      "date": "Tue, 19 May 2026 10:45:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "cd1d4ea20342",
+      "title": "AI safety needs social scientists",
+      "url": "https://openai.com/index/ai-safety-needs-social-scientists",
+      "date": "Tue, 19 Feb 2019 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "db4163128c8e",
+      "title": "Semi-supervised knowledge transfer for deep learning from private training data",
+      "url": "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data",
+      "date": "Tue, 18 Oct 2016 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "814d82eb231b",
+      "title": "Intuit and OpenAI join forces on new AI-powered experiences",
+      "url": "https://openai.com/index/intuit-partnership",
+      "date": "Tue, 18 Nov 2025 05:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ed84f4b6a776",
+      "title": "How OpenAI uses ChatGPT Atlas at work",
+      "url": "https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work",
+      "date": "Tue, 18 Nov 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d3cb5d4d8166",
+      "title": "EliseAI improves housing and healthcare efficiency with AI",
+      "url": "https://openai.com/index/eliseai-minna-song",
+      "date": "Tue, 18 Mar 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2d7884f118d7",
+      "title": "New in ChatGPT for Business: March 2025",
+      "url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
+      "date": "Tue, 18 Mar 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0b59ef730f52",
+      "title": "Surging developer productivity with custom GPTs",
+      "url": "https://openai.com/index/paf",
+      "date": "Tue, 18 Jun 2024 08:45:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "99c118a374b5",
+      "title": "Achieving 10x growth with agentic sales prospecting",
+      "url": "https://openai.com/index/clay",
+      "date": "Tue, 18 Jun 2024 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "db253aecaed2",
+      "title": "Partnership with American Journalism Project to support local news",
+      "url": "https://openai.com/index/partnership-with-american-journalism-project-to-support-local-news",
+      "date": "Tue, 18 Jul 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "dbe2e8dc6cd9",
+      "title": "Introducing the SWE-Lancer benchmark",
+      "url": "https://openai.com/index/swe-lancer",
+      "date": "Tue, 18 Feb 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e4563871866d",
+      "title": "ChatGPT Ads expands across Europe",
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
+      "date": "Tue, 18 Aug 2026 22:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "67f37d861d34",
+      "title": "Strengthening democratic oversight in national security",
+      "url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
+      "date": "Tue, 18 Aug 2026 19:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9765648ad527",
+      "title": "Partnering with CodeAI to prepare the first AI generation",
+      "url": "https://openai.com/index/partnering-with-codeai",
+      "date": "Tue, 18 Aug 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "68c52c81310f",
+      "title": "Pacing model development in an era of cyber-critical capabilities",
+      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+      "date": "Tue, 18 Aug 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "01003c6680bc",
+      "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
+      "url": "https://openai.com/index/chatgpt-for-teens",
+      "date": "Tue, 18 Aug 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7d7eacff40aa",
+      "title": "Asana completed a years-long code migration in 2 weeks with Codex",
+      "url": "https://openai.com/index/asana",
+      "date": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "dfcf73efa3a6",
+      "title": "How NVIDIA scales expertise with ChatGPT Work",
+      "url": "https://openai.com/index/nvidia/chatgpt-work",
+      "date": "Tue, 18 Aug 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "decdc62c4c76",
+      "title": "Using GPT-4 to improve teaching and learning in Brazil",
+      "url": "https://openai.com/index/arco-education",
+      "date": "Tue, 17 Sep 2024 05:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e81be556726a",
+      "title": "Emergent tool use from multi-agent interaction",
+      "url": "https://openai.com/index/emergent-tool-use",
+      "date": "Tue, 17 Sep 2019 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2cd100e4a047",
+      "title": "Domain randomization and generative models for robotic grasping",
+      "url": "https://openai.com/index/domain-randomization-and-generative-models-for-robotic-grasping",
+      "date": "Tue, 17 Oct 2017 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "549a77347d5e",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "date": "Tue, 17 Nov 2026 17:45:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c6c361c53bc4",
+      "title": "Introducing ChatGPT for Sales",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "590cb0b9c5dd",
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "date": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "58da9c66b145",
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "date": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0604bc2b50fc",
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "date": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "1e673d33f797",
+      "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
+      "url": "https://openai.com/index/japan-teen-safety-blueprint",
+      "date": "Tue, 17 Mar 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c3d41e50070e",
+      "title": "Introducing GPT-5.4 mini and nano",
+      "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
+      "date": "Tue, 17 Mar 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e4cbc2849b39",
+      "title": "Equipping workers with insights about compensation",
+      "url": "https://openai.com/index/equipping-workers-with-insights-about-compensation",
+      "date": "Tue, 17 Mar 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "96be204cd0c3",
+      "title": "OpenAI o1 and new tools for developers",
+      "url": "https://openai.com/index/o1-and-new-tools-for-developers",
+      "date": "Tue, 17 Dec 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "312a656946d6",
+      "title": "Introducing Stargate UK",
+      "url": "https://openai.com/index/introducing-stargate-uk",
+      "date": "Tue, 16 Sep 2025 14:30:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4db07a829f8c",
+      "title": "Teen safety, freedom, and privacy",
+      "url": "https://openai.com/index/teen-safety-freedom-and-privacy",
+      "date": "Tue, 16 Sep 2025 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b295661bec92",
+      "title": "Building towards age prediction",
+      "url": "https://openai.com/index/building-towards-age-prediction",
+      "date": "Tue, 16 Sep 2025 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3b5a2cc880cb",
+      "title": "Robots that learn",
+      "url": "https://openai.com/index/robots-that-learn",
+      "date": "Tue, 16 May 2017 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b387731f4f83",
+      "title": "Predicting model behavior before release by simulating deployment",
+      "url": "https://openai.com/index/deployment-simulation",
+      "date": "Tue, 16 Jun 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "01a7eea09f94",
+      "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
+      "url": "https://openai.com/index/democratic-inputs-to-ai-grant-program-update",
+      "date": "Tue, 16 Jan 2024 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c8771e7bd03b",
+      "title": "Evaluating AI’s ability to perform scientific research tasks",
+      "url": "https://openai.com/index/frontierscience",
+      "date": "Tue, 16 Dec 2025 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e63ddad45fc6",
+      "title": "Measuring AI’s capability to accelerate biological research",
+      "url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+      "date": "Tue, 16 Dec 2025 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4ee4e44c53ad",
+      "title": "Staying ahead in the age of AI",
+      "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+      "date": "Tue, 16 Dec 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b42f6fefb200",
+      "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
+      "url": "https://openai.com/index/new-chatgpt-images-is-here",
+      "date": "Tue, 16 Dec 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5f38a7076e8e",
+      "title": "Team update",
+      "url": "https://openai.com/index/team-update-august",
+      "date": "Tue, 16 Aug 2016 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "16a7b27ed0ae",
+      "title": "Your Agent Aced the Task. Will It Do It Again?",
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+      "date": "Tue, 15 Sep 2026 16:00:44 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3d70566d39d9",
+      "title": "Evaluating fairness in ChatGPT",
+      "url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
+      "date": "Tue, 15 Oct 2024 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "a0490b7a7d51",
+      "title": "Solving Rubik’s Cube with a robot hand",
+      "url": "https://openai.com/index/solving-rubiks-cube",
+      "date": "Tue, 15 Oct 2019 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "2eb8eff8c978",
+      "title": "OpenAI and Microsoft",
+      "url": "https://openai.com/index/openai-and-microsoft",
+      "date": "Tue, 15 Nov 2016 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c693babff433",
+      "title": "#Exploration: A study of count-based exploration for deep reinforcement learning",
+      "url": "https://openai.com/index/exploration",
+      "date": "Tue, 15 Nov 2016 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "07d94d6636db",
+      "title": "New GPT-3 capabilities: Edit & insert",
+      "url": "https://openai.com/index/gpt-3-edit-insert",
+      "date": "Tue, 15 Mar 2022 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "900ebdfcfb39",
+      "title": "Intellectual freedom by design",
+      "url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
+      "date": "Tue, 15 Jul 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "79155542d04e",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "date": "Tue, 15 Dec 2026 21:00:00 +0000",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "1696c52903aa",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "date": "Tue, 15 Dec 2026 20:43:18 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b475d72c4056",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "date": "Tue, 15 Dec 2026 19:38:01 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5d87fe81885a",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "date": "Tue, 15 Dec 2026 19:22:56 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3234257a61f6",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "48433b39df14",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "date": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e4678430e844",
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "date": "Tue, 15 Dec 2026 16:39:10 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9b3df050c1de",
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "date": "Tue, 15 Dec 2026 16:34:45 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ac07c994edaa",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "date": "Tue, 15 Dec 2026 16:32:34 +0000",
+      "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ba2aeecae33d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7b1a45eb0a6a",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b998739adf02",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6276ecf02783",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "1c1029e3ac6a",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "a914997cff1f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "69e1859540fc",
+      "title": "Using GPT-4 for content moderation",
+      "url": "https://openai.com/index/using-gpt-4-for-content-moderation",
+      "date": "Tue, 15 Aug 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "362fb2f82bf9",
+      "title": "OpenAI announces nonprofit commission advisors",
+      "url": "https://openai.com/index/nonprofit-commission-advisors",
+      "date": "Tue, 15 Apr 2025 13:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ad208f26f505",
+      "title": "Our updated Preparedness Framework",
+      "url": "https://openai.com/index/updating-our-preparedness-framework",
+      "date": "Tue, 15 Apr 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5b9bbae6d729",
+      "title": "Expert Council on Well-Being and AI",
+      "url": "https://openai.com/index/expert-council-on-well-being-and-ai",
+      "date": "Tue, 14 Oct 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0b71e1c57cdb",
+      "title": "Argentina’s AI opportunity",
+      "url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
+      "date": "Tue, 14 Oct 2025 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ab01dc4f64c9",
+      "title": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist",
+      "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist",
+      "date": "Tue, 14 May 2024 18:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3f469ebd98c7",
+      "title": "GPT-4",
+      "url": "https://openai.com/index/gpt-4-research",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4418bc3a4906",
+      "title": "Filling crucial language learning gaps",
+      "url": "https://openai.com/index/duolingo",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9611a3435077",
+      "title": "Powering virtual education for the classroom",
+      "url": "https://openai.com/index/khan-academy",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "fa92618d64df",
+      "title": "Stripe",
+      "url": "https://openai.com/index/stripe",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e20533c67052",
+      "title": "Preserving languages for the future",
+      "url": "https://openai.com/index/government-of-iceland",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "10869ee52892",
+      "title": "Transforming visual accessibility",
+      "url": "https://openai.com/index/be-my-eyes",
+      "date": "Tue, 14 Mar 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5718db2d8273",
+      "title": "GPT-4",
+      "url": "https://openai.com/index/gpt-4",
+      "date": "Tue, 14 Mar 2023 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "92ab1f77dd8c",
+      "title": "How to manage AI investments in the agentic era",
+      "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+      "date": "Tue, 14 Jul 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b9a7811027c8",
+      "title": "Data science workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+      "date": "Tue, 14 Jul 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "40d7f59e4718",
+      "title": "Sales workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+      "date": "Tue, 14 Jul 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e28fa80cc148",
+      "title": "Adebayo Ogunlesi joins OpenAI’s Board of Directors",
+      "url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+      "date": "Tue, 14 Jan 2025 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7a34ba14b5f6",
+      "title": "Customizing GPT-3 for your application",
+      "url": "https://openai.com/index/customizing-gpt-3",
+      "date": "Tue, 14 Dec 2021 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "88ece0f5d540",
+      "title": "Trusted access for the next era of cyber defense",
+      "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
+      "date": "Tue, 14 Apr 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "53d4cf737709",
+      "title": "OpenAI Microscope",
+      "url": "https://openai.com/index/microscope",
+      "date": "Tue, 14 Apr 2020 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "550c4c02e9ff",
+      "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+      "date": "Tue, 13 Oct 2026 17:05:48 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ffc748cb8d88",
+      "title": "Higgsfield takes AI video from 1 minute to over 10",
+      "url": "https://openai.com/index/higgsfield-longer-videos-voice",
+      "date": "Tue, 13 Oct 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c83d908d2e0f",
+      "title": "Function calling and other API updates",
+      "url": "https://openai.com/index/function-calling-and-other-api-updates",
+      "date": "Tue, 13 Jun 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ef3d36cbc083",
+      "title": "Learning from human preferences",
+      "url": "https://openai.com/index/learning-from-human-preferences",
+      "date": "Tue, 13 Jun 2017 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0ab97666c3ce",
+      "title": "Zenken boosts a lean sales team with ChatGPT Enterprise",
+      "url": "https://openai.com/index/zenken",
+      "date": "Tue, 13 Jan 2026 16:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ead564c429c9",
+      "title": "Memory and new controls for ChatGPT",
+      "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+      "date": "Tue, 13 Feb 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "78f0aa803a2f",
+      "title": "Introducing SWE-bench Verified",
+      "url": "https://openai.com/index/introducing-swe-bench-verified",
+      "date": "Tue, 13 Aug 2024 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "7d12c750a4ea",
+      "title": "Finance workflows with ChatGPT Work",
+      "url": "https://openai.com/academy/how-finance-teams-use-codex",
+      "date": "Tue, 12 May 2026 15:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6498bc3d3050",
+      "title": "How NVIDIA engineers and researchers build with Codex",
+      "url": "https://openai.com/index/nvidia",
+      "date": "Tue, 12 May 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "c31ba2e9026b",
+      "title": "What Parameter Golf taught us about AI-assisted research",
+      "url": "https://openai.com/index/what-parameter-golf-taught-us",
+      "date": "Tue, 12 May 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "8a196e8c3ae2",
+      "title": "AutoScout24 scales engineering with AI-powered workflows",
+      "url": "https://openai.com/index/autoscout24",
+      "date": "Tue, 12 May 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "63e32264deb3",
+      "title": "OpenAI’s letter to Governor Newsom on harmonized regulation",
+      "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+      "date": "Tue, 12 Aug 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "fd78855f062f",
+      "title": "Scaling accounting capacity with OpenAI",
+      "url": "https://openai.com/index/basis",
+      "date": "Tue, 12 Aug 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b164ccd59792",
+      "title": "Transfer from simulation to real world through learning deep inverse dynamics model",
+      "url": "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model",
+      "date": "Tue, 11 Oct 2016 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "042d99531630",
+      "title": "New tools for building agents",
+      "url": "https://openai.com/index/new-tools-for-building-agents",
+      "date": "Tue, 11 Mar 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "de2ca3d7578d",
+      "title": "Testing ads in ChatGPT",
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "date": "Tue, 11 Aug 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "b274e00978a8",
+      "title": "Daybreak models are now available on AWS",
+      "url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+      "date": "Tue, 11 Aug 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "04acd1311398",
+      "title": "Announcing OpenAI’s Bug Bounty Program",
+      "url": "https://openai.com/index/bug-bounty-program",
+      "date": "Tue, 11 Apr 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "cea40bbbc6df",
+      "title": "Put AI to work: Lessons from hundreds of successful deployments",
+      "url": "https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments",
+      "date": "Tue, 10 Sep 2024 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "46ecb159c153",
+      "title": "Helping caregivers use AI in everyday life",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "date": "Tue, 10 Nov 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5ca4dc7b6d88",
+      "title": "Introducing Businesses in ChatGPT",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "date": "Tue, 10 Nov 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "01a8528fa117",
+      "title": "Closing the AI guidance gap in education",
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+      "date": "Tue, 10 Nov 2026 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "4e3e5904c85a",
+      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+      "url": "https://openai.com/index/singapore-airlines-travel-work",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3588ceed4155",
+      "title": "Work at the Frontier: AI’s effect on freelance work",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "date": "Tue, 10 Nov 2026 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "1ff74ee2cb10",
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "url": "https://openai.com/index/cogent-security",
+      "date": "Tue, 10 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "724fae925148",
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "date": "Tue, 10 Nov 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "3229de0d9192",
+      "title": "Decision Models in Hugging Face",
+      "url": "https://huggingface.co/blog/decision",
+      "date": "Tue, 10 Nov 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "458a72f18aa6",
+      "title": "Improving instruction hierarchy in frontier LLMs",
+      "url": "https://openai.com/index/instruction-hierarchy-challenge",
+      "date": "Tue, 10 Mar 2026 11:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "88306bd64ac1",
+      "title": "New ways to learn math and science in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+      "date": "Tue, 10 Mar 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "030d5098cabd",
+      "title": "OpenAI Codex",
+      "url": "https://openai.com/index/openai-codex",
+      "date": "Tue, 10 Aug 2021 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "ec62005855d1",
+      "title": "Gotta Learn Fast: A new benchmark for generalization in RL",
+      "url": "https://openai.com/index/gotta-learn-fast",
+      "date": "Tue, 10 Apr 2018 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "00474c9a0aa5",
+      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
+      "url": "https://openai.com/index/safetykit",
+      "date": "Tue, 09 Sep 2025 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "8fc104fc644b",
+      "title": "OpenAI Fellows Winter 2019 & Interns Summer 2019",
+      "url": "https://openai.com/index/openai-fellows-interns-2019",
+      "date": "Tue, 09 Oct 2018 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "0031e98f51e1",
+      "title": "Language models can explain neurons in language models",
+      "url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
+      "date": "Tue, 09 May 2023 07:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "d484de5576e8",
+      "title": "How engineers at Nextdoor use Codex to build without limits",
+      "url": "https://openai.com/index/nextdoor",
+      "date": "Tue, 09 Jun 2026 12:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e8e11bcb3ae6",
+      "title": "What Codex unlocks for Notion",
+      "url": "https://openai.com/index/notion",
+      "date": "Tue, 09 Jun 2026 10:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "31f4bff2af38",
+      "title": "Industrial policy for the Intelligence Age",
+      "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
+      "date": "Tue, 09 Jun 2026 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "6f02985cfa1d",
+      "title": "How Scout24 is building the next generation of real-estate search with AI",
+      "url": "https://openai.com/index/scout24",
+      "date": "Tue, 09 Dec 2025 16:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "16821e032fa0",
+      "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
+      "url": "https://openai.com/index/agentic-ai-foundation",
+      "date": "Tue, 09 Dec 2025 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9a85e117fda2",
+      "title": "Launching our first OpenAI Certifications courses",
+      "url": "https://openai.com/index/openai-certificate-courses",
+      "date": "Tue, 09 Dec 2025 06:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "dd8b3c77e471",
+      "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
+      "url": "https://openai.com/index/openai-appoints-denise-dresser",
+      "date": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9983b0e62490",
+      "title": "Commonwealth Bank of Australia builds AI fluency at scale",
+      "url": "https://openai.com/index/commonwealth-bank-of-australia",
+      "date": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "e8c744380d8b",
+      "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+      "url": "https://openai.com/index/deutsche-telekom-collaboration",
+      "date": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
       "tags": [
