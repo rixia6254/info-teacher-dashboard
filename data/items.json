@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:51:32.562777+00:00",
+  "generated_at": "2026-12-29T04:04:40.287812+00:00",
   "items": [
     {
       "id": "01d3551fbdf4",
@@ -2094,18 +2094,6 @@
       "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
       "date": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "e9712e14877b",
-      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-      "date": "Wed, 16 Dec 2026 17:00:00 +0000",
       "source": "Google AI Blog",
       "category": "AI",
       "important_hint": false,
@@ -7194,6 +7182,18 @@
       "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
       "url": "https://openai.com/index/agentic-ai-foundation",
       "date": "Tue, 09 Dec 2025 09:00:00 GMT",
+      "source": "OpenAI News",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "9a85e117fda2",
+      "title": "Launching our first OpenAI Certifications courses",
+      "url": "https://openai.com/index/openai-certificate-courses",
+      "date": "Tue, 09 Dec 2025 06:00:00 GMT",
       "source": "OpenAI News",
       "category": "AI",
       "important_hint": false,
