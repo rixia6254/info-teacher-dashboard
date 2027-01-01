@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:03:52.675285+00:00",
+  "generated_at": "2027-01-01T02:19:46.348403+00:00",
   "items": [
     {
       "id": "01d3551fbdf4",
@@ -187,6 +187,18 @@
       "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
       "date": "Wed, 30 Dec 2026 16:30:52 +0000",
       "source": "AWS Machine Learning Blog",
+      "category": "AI",
+      "important_hint": false,
+      "tags": [
+        "#生成AI"
+      ]
+    },
+    {
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "source": "Hugging Face Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
@@ -5395,18 +5407,6 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "source": "OpenAI News",
-      "category": "AI",
-      "important_hint": false,
-      "tags": [
-        "#生成AI"
-      ]
-    },
-    {
-      "id": "c0770453036c",
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-      "date": "Tue, 22 Dec 2026 16:48:34 +0000",
-      "source": "AWS Machine Learning Blog",
       "category": "AI",
       "important_hint": false,
       "tags": [
